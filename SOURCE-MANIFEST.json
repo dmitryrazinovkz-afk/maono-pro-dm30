@@ -1,112 +1,141 @@
 {
-  "scope": "Curated project-owned source set. Documentation/media authored by separate tasks are outside this source manifest. No publication performed.",
+  "scope": "Curated project-owned public sources. sha256 identifies the published UTF-8 file; source_sha256 records the original local input. Documentation and media are outside this source manifest.",
   "included": [
     {
       "path": "desktop/ZzzverDM30.cs",
       "source": "desktop/ZzzverDM30.cs",
       "source_sha256": "7a345e1107f64ee330d8eba9ed7031a2a2080fc6771c1e711b3a82b6fde9f88b",
-      "sha256": "3b4b4293168d8573a3eb2f16e1b785d42fbdb88db0527705e5419fa549f5e58b",
+      "sha256": "8c217ddefc7c0665a844bd4dd9645a8425b7fb0daba1a8d46574dfbf06ba053a",
       "transformations": [
-        "Removed developer-specific Codex runtime fallback. Explicit external Python configuration remains."
+        "Removed developer-specific Codex runtime fallback. Explicit external Python configuration remains.",
+        "Normalized UTF-8 without BOM for the public repository."
       ]
     },
     {
       "path": "desktop/ControlsV2.cs",
       "source": "desktop/ControlsV2.cs",
       "source_sha256": "ef789fe042e87e4c36dc5d392008016a58cab5fe639dc2d5fc92d391184b1c73",
-      "sha256": "7225843f74003793bae56050af43fa9aaef16fcc91687a6164f2adaae8170b77",
-      "transformations": []
+      "sha256": "77a61a52e154788a08edb10ba4151bfc8871f235899e2278961f50f78aa400be",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/SoundEditors.cs",
       "source": "desktop/SoundEditors.cs",
       "source_sha256": "d3869ff64429910ff0358879319449da6842cafa4bf3b2d8d7c6360d71da9b0b",
-      "sha256": "d87688dd92146b2f426e7eccc5f2e1b789cb5d49ffdad23ba04d1ed4358f4486",
-      "transformations": []
+      "sha256": "b91fa24b65fc3c41a30f6dbfaf11b49f7e75336b31f756b2fee3dbe9d3e37140",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/SettingHelp.cs",
       "source": "desktop/SettingHelp.cs",
       "source_sha256": "39fe91fd32e6b25e269b760047e09ccb687bf10edc1666771fe0c1c1f6a047e0",
-      "sha256": "6aa82744139f05d85cde9a3a688718988930263919e835c825a2dfdb2396812d",
-      "transformations": []
+      "sha256": "acad079dda230ccdf53cd525460d8a7718ebe8bf3fc95a43b0d7815536f52962",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/AppStartup.cs",
       "source": "desktop/AppStartup.cs",
       "source_sha256": "ea9c91e68bdfba3f5b03352e2f9eb76c974df73386d3034e5071a7a3b5753063",
-      "sha256": "68975a29871caeba3cdb8b2791451f0601ecce31c059de2656b57593455ce4e9",
-      "transformations": []
+      "sha256": "6f62e2ca35e3bba8c27d017431c375bf933c76c5b7dd3bad62b10e406e62f6e6",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/ThinScrollPanel.cs",
       "source": "desktop/ThinScrollPanel.cs",
       "source_sha256": "5205f2e68d6eb96d2072a51704acc3601bdaaffd664bdc825809b3822aa52f64",
-      "sha256": "d6aff3c0b9c6bc8865d7ed38cd32cb27d2f8f27c0f350688d24f96bce02f7881",
-      "transformations": []
+      "sha256": "28f6e3fbe6472893cf0f63334a9c72c0bbc813bdc774ccc519a60f2c7bc62796",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/WindowChrome.cs",
       "source": "desktop/WindowChrome.cs",
       "source_sha256": "65db3fa0555707ffaf9cce6b1ef0ae4ad1e7ca1ae77ad96f336110a635b77b03",
-      "sha256": "bd74d1a2cb54a1e78970bbf3efa2bd8d12c8d2faa108f990e872cc876187cb63",
-      "transformations": []
+      "sha256": "44b3454debb53bb2784244d0d5c07c28418bb60bbc8ac894c1a8cdd9b0af887d",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/InfoTip.cs",
       "source": "desktop/InfoTip.cs",
       "source_sha256": "a7212dd71e5d813bdd888f4d661c430cfd87cceaebed6dce2015049e0ebca338",
-      "sha256": "bfbebb54408d2a9981a160bd45bc443d4386108c4752a6f667141d61e11e40a3",
-      "transformations": []
+      "sha256": "4caa640092346e21be757c8d7bd7fa33ac57a6e280bd5dfd8a29f84af286d622",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/VoiceEffects.cs",
       "source": "desktop/VoiceEffects.cs",
       "source_sha256": "a280f47655b2eff2c4ac873c281fcd03c78d0d008803ee9eb68a5ce5aa06eb7c",
-      "sha256": "572798cba8f42808d58d1b3576608eb37518a0957deb21faa1799349593af706",
-      "transformations": []
+      "sha256": "3aff0a7ad4c4adbe9cf3b17fbbeba605c905709c5309fd3bd7620842ebb12d0e",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/VoiceAudio.cs",
       "source": "desktop/VoiceAudio.cs",
       "source_sha256": "24fde231a4e3eb2000c1b19e90ee3b9145eb9cc4ee2b6e5e1df0be148072b2ef",
-      "sha256": "70ddca92b99d0512baa152d30b59c0434cf46594223b4eea905e9c20d43d9e16",
-      "transformations": []
+      "sha256": "d8fbe9d232e732b25ca57db275aa3d97e61cde63c51b73e60e5634600c8debc0",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/VoiceSystemMicrophone.cs",
       "source": "desktop/VoiceSystemMicrophone.cs",
       "source_sha256": "c7f46275cd051523e255b2b7a910cbfc72fd7b4c9370f59f80c089187a79f464",
-      "sha256": "5a671db38e804b5b85befad08842473f4f46fb88037d6bb6e2ec0751c0f76ef6",
-      "transformations": []
+      "sha256": "415a1c4078560011604aee3ba0d4ea9c466d97f6f837365b0b65eda30d711afa",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/VoicePanel.cs",
       "source": "desktop/VoicePanel.cs",
       "source_sha256": "5c230764e4a0d651fa3c41b9cc1ab71fabdf6c92bf6172b43c819b5c13261591",
-      "sha256": "b8cec2577902e29d63993438445c928afc16f083b06e519863121bfc5c489798",
-      "transformations": []
+      "sha256": "7b095bac82292c6681ac90a3711e2cc9887fcab580059509b08984744be19363",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/NeuralVoiceBridge.cs",
       "source": "desktop/NeuralVoiceBridge.cs",
       "source_sha256": "00686b071baea7a32da7a3e69ec1b6a45627285b0b44bd453ec39bd5b0daaa24",
-      "sha256": "90375b9e621111f82e138574ca2ac2e34f30411dc1021210e5468e73e68a66c8",
-      "transformations": []
+      "sha256": "89349432533a4e95abf9184abff56d535f1cf90ead924ad4621e6d178f8b273d",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/AudioInputPresentation.cs",
       "source": "desktop/AudioInputPresentation.cs",
       "source_sha256": "418a3f42954f7aa1da3591477a35b33da32a6a682ddebdb4203c0f10a7b320f0",
-      "sha256": "52408eb8d9ba48325f47b746ef88a3f9938e0dff5791d49c3cae3e3d7c409b4c",
-      "transformations": []
+      "sha256": "d4450b34bd92a2747ec0648d50c8f038209923da8d87aaf8a2efd5cc0a614a95",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/HidRecoveryPolicy.cs",
       "source": "desktop/HidRecoveryPolicy.cs",
       "source_sha256": "c50cb442a002a41647b2bf37f6d761187a9a32b44373a7b6153b48b6b9b56399",
-      "sha256": "ba790b4267a20f8623d1170640a3ab439cd1ebfa28af4ac05d3b20ca3a169cb8",
-      "transformations": []
+      "sha256": "53feca3a75f72842ab21fda176079aadf09443b4954c97a394436d1904866845",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "host/device_controller.py",
@@ -238,8 +267,10 @@
       "path": "desktop/assets/RenderHaloIcon.cs",
       "source": "desktop/assets/RenderHaloIcon.cs",
       "source_sha256": "aa47423a350b5a0e5f47de32344aad6e72b422b6d4a2a9cfe1ea5bbfdbebc7bb",
-      "sha256": "75088a68ddc88040299981f19f0e45cbfc834bae3f791096dd7d794c443b9ed0",
-      "transformations": []
+      "sha256": "55030379b1d65c86b5dcfabe859767e2e83790c493f749b9c2daca4ffd9fce4b",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/app.manifest",
@@ -331,57 +362,73 @@
       "path": "desktop/tests/VoiceEffectsChecks.cs",
       "source": "desktop/tests/VoiceEffectsChecks.cs",
       "source_sha256": "509ee5cce6ea1263fe8d9762ece6f4d7b8c3bf6e57a40c46015e011352ba5125",
-      "sha256": "ff2aa5de70c1b470671e8da1926c695caf747913d025f893ec0493ede7060703",
-      "transformations": []
+      "sha256": "0fce7d856295f4f126b471a6879a69f1e29ee0a877af37b832ec5f414639e19b",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/VoiceAudioTests.cs",
       "source": "desktop/tests/VoiceAudioTests.cs",
       "source_sha256": "fa55aeb079094bac93a13684609d5db3bc8de835c2db0f3cbe2b357f3c357e39",
-      "sha256": "c6994b44786cf12328b1930650ab5d5f2e89e7f7b689ffdd3afcaffd369bfe4d",
-      "transformations": []
+      "sha256": "ab4c70a4ea1ee8b69b74e8f330899bdc5be24e9051443d9122c260d57ca29657",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/VoiceSystemMicrophoneTests.cs",
       "source": "desktop/tests/VoiceSystemMicrophoneTests.cs",
       "source_sha256": "60bf40661d32b8771f6b0e0b9e780b2679f6e9bac4c32bc17b5b08fa4a5cdfeb",
-      "sha256": "600ab9dc2b063e8c33c50841daedcae750a364fbb46def132e3059983a51ad0d",
-      "transformations": []
+      "sha256": "d05b2feb743662d1506b17225e4eaf9c7f0a33081c3d974c30b17b672d2f9d3c",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/VoiceGlobalModeChecks.cs",
       "source": "desktop/tests/VoiceGlobalModeChecks.cs",
       "source_sha256": "63bf0fb1ba4f937f8aa0278b74cfa55d7f8ffda1d68c37193bf1751c5c01202d",
-      "sha256": "ec0eea2ad800dfa1933108117485a2d298e5b059fa89cf6185ad43b774e5573d",
-      "transformations": []
+      "sha256": "9d71cd917f67bc58cccbdb2194f70bb21aaae8a55d72ac774dcdd1579c968524",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/VoiceDeviceSelectionChecks.cs",
       "source": "desktop/tests/VoiceDeviceSelectionChecks.cs",
       "source_sha256": "a0409c831e27fad431690db2b57986269a50bf729b815415b99f32932a541a2c",
-      "sha256": "cf2e7c9cc423d1c43952bf4e5b9652d290b8dcad800c48bec6d19b94e201113b",
-      "transformations": []
+      "sha256": "3907824eb4fcb06d7bb517910ddd4fe37dfcc42aaf42bf794bdc5ccccb5afa83",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/AudioInputPresentationChecks.cs",
       "source": "desktop/tests/AudioInputPresentationChecks.cs",
       "source_sha256": "9b206069e4f6e764666be9ff0996d07fb5cad3e8ad2d464d1c5cab316b10a35c",
-      "sha256": "5ae0aed9aecf7318106f98e996aefd47f10bf2cc44405b6a6d2ab16c5aff23cf",
-      "transformations": []
+      "sha256": "1476013ff460f677ab21dc37081aa4dbbe6fe76f10a731527df0c8229823f909",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/HidRecoveryChecks.cs",
       "source": "desktop/tests/HidRecoveryChecks.cs",
       "source_sha256": "069799ccf42f2f9b2e74a7b1d41b67db0f7fa13cdf6196b857c8f68be2f2eeb4",
-      "sha256": "601081fe98e512069e6ed2aa6326960553a2cc8c7776debcc0c2db071f98e4da",
-      "transformations": []
+      "sha256": "c3b0e4056a586739ae170d96d2e651a00acb7d5db6edb1f28c07898366c1dcaf",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "desktop/tests/VoiceRadioSquelchChecks.cs",
       "source": "desktop/tests/VoiceRadioSquelchChecks.cs",
       "source_sha256": "5a0b3eb26ff65b56042767118701737073380d0d0b49464e6ad1864bcdc5dc27",
-      "sha256": "1f45d6ebc697289f920f4127ddf44b00f0d699c84d182a1024b6c2c11725f3a9",
-      "transformations": []
+      "sha256": "1afda5ee6850c70d90b555c18d68e31697287881f421f905013e3dc4559dfaeb",
+      "transformations": [
+        "Normalized UTF-8 without BOM for the public repository."
+      ]
     },
     {
       "path": "experimental/firmware/led_patch.s",
