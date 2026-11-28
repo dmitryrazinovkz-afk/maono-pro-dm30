@@ -1,0 +1,4 @@
+# Separately installed dependencies; no third-party code is vendored here.
+# Exact versions used by the local comparison on Python3.15.2 Windows x64.
+numpy==2.5.5
+pedalboard==0.9.26

@@ -1,0 +1,548 @@
+{
+  "scope": "Curated project-owned source set. Documentation/media authored by separate tasks are outside this source manifest. No publication performed.",
+  "included": [
+    {
+      "path": "desktop/ZzzverDM30.cs",
+      "source": "desktop/ZzzverDM30.cs",
+      "source_sha256": "7a345e1107f64ee330d8eba9ed7031a2a2080fc6771c1e711b3a82b6fde9f88b",
+      "sha256": "3b4b4293168d8573a3eb2f16e1b785d42fbdb88db0527705e5419fa549f5e58b",
+      "transformations": [
+        "Removed developer-specific Codex runtime fallback. Explicit external Python configuration remains."
+      ]
+    },
+    {
+      "path": "desktop/ControlsV2.cs",
+      "source": "desktop/ControlsV2.cs",
+      "source_sha256": "ef789fe042e87e4c36dc5d392008016a58cab5fe639dc2d5fc92d391184b1c73",
+      "sha256": "7225843f74003793bae56050af43fa9aaef16fcc91687a6164f2adaae8170b77",
+      "transformations": []
+    },
+    {
+      "path": "desktop/SoundEditors.cs",
+      "source": "desktop/SoundEditors.cs",
+      "source_sha256": "d3869ff64429910ff0358879319449da6842cafa4bf3b2d8d7c6360d71da9b0b",
+      "sha256": "d87688dd92146b2f426e7eccc5f2e1b789cb5d49ffdad23ba04d1ed4358f4486",
+      "transformations": []
+    },
+    {
+      "path": "desktop/SettingHelp.cs",
+      "source": "desktop/SettingHelp.cs",
+      "source_sha256": "39fe91fd32e6b25e269b760047e09ccb687bf10edc1666771fe0c1c1f6a047e0",
+      "sha256": "6aa82744139f05d85cde9a3a688718988930263919e835c825a2dfdb2396812d",
+      "transformations": []
+    },
+    {
+      "path": "desktop/AppStartup.cs",
+      "source": "desktop/AppStartup.cs",
+      "source_sha256": "ea9c91e68bdfba3f5b03352e2f9eb76c974df73386d3034e5071a7a3b5753063",
+      "sha256": "68975a29871caeba3cdb8b2791451f0601ecce31c059de2656b57593455ce4e9",
+      "transformations": []
+    },
+    {
+      "path": "desktop/ThinScrollPanel.cs",
+      "source": "desktop/ThinScrollPanel.cs",
+      "source_sha256": "5205f2e68d6eb96d2072a51704acc3601bdaaffd664bdc825809b3822aa52f64",
+      "sha256": "d6aff3c0b9c6bc8865d7ed38cd32cb27d2f8f27c0f350688d24f96bce02f7881",
+      "transformations": []
+    },
+    {
+      "path": "desktop/WindowChrome.cs",
+      "source": "desktop/WindowChrome.cs",
+      "source_sha256": "65db3fa0555707ffaf9cce6b1ef0ae4ad1e7ca1ae77ad96f336110a635b77b03",
+      "sha256": "bd74d1a2cb54a1e78970bbf3efa2bd8d12c8d2faa108f990e872cc876187cb63",
+      "transformations": []
+    },
+    {
+      "path": "desktop/InfoTip.cs",
+      "source": "desktop/InfoTip.cs",
+      "source_sha256": "a7212dd71e5d813bdd888f4d661c430cfd87cceaebed6dce2015049e0ebca338",
+      "sha256": "bfbebb54408d2a9981a160bd45bc443d4386108c4752a6f667141d61e11e40a3",
+      "transformations": []
+    },
+    {
+      "path": "desktop/VoiceEffects.cs",
+      "source": "desktop/VoiceEffects.cs",
+      "source_sha256": "a280f47655b2eff2c4ac873c281fcd03c78d0d008803ee9eb68a5ce5aa06eb7c",
+      "sha256": "572798cba8f42808d58d1b3576608eb37518a0957deb21faa1799349593af706",
+      "transformations": []
+    },
+    {
+      "path": "desktop/VoiceAudio.cs",
+      "source": "desktop/VoiceAudio.cs",
+      "source_sha256": "24fde231a4e3eb2000c1b19e90ee3b9145eb9cc4ee2b6e5e1df0be148072b2ef",
+      "sha256": "70ddca92b99d0512baa152d30b59c0434cf46594223b4eea905e9c20d43d9e16",
+      "transformations": []
+    },
+    {
+      "path": "desktop/VoiceSystemMicrophone.cs",
+      "source": "desktop/VoiceSystemMicrophone.cs",
+      "source_sha256": "c7f46275cd051523e255b2b7a910cbfc72fd7b4c9370f59f80c089187a79f464",
+      "sha256": "5a671db38e804b5b85befad08842473f4f46fb88037d6bb6e2ec0751c0f76ef6",
+      "transformations": []
+    },
+    {
+      "path": "desktop/VoicePanel.cs",
+      "source": "desktop/VoicePanel.cs",
+      "source_sha256": "5c230764e4a0d651fa3c41b9cc1ab71fabdf6c92bf6172b43c819b5c13261591",
+      "sha256": "b8cec2577902e29d63993438445c928afc16f083b06e519863121bfc5c489798",
+      "transformations": []
+    },
+    {
+      "path": "desktop/NeuralVoiceBridge.cs",
+      "source": "desktop/NeuralVoiceBridge.cs",
+      "source_sha256": "00686b071baea7a32da7a3e69ec1b6a45627285b0b44bd453ec39bd5b0daaa24",
+      "sha256": "90375b9e621111f82e138574ca2ac2e34f30411dc1021210e5468e73e68a66c8",
+      "transformations": []
+    },
+    {
+      "path": "desktop/AudioInputPresentation.cs",
+      "source": "desktop/AudioInputPresentation.cs",
+      "source_sha256": "418a3f42954f7aa1da3591477a35b33da32a6a682ddebdb4203c0f10a7b320f0",
+      "sha256": "52408eb8d9ba48325f47b746ef88a3f9938e0dff5791d49c3cae3e3d7c409b4c",
+      "transformations": []
+    },
+    {
+      "path": "desktop/HidRecoveryPolicy.cs",
+      "source": "desktop/HidRecoveryPolicy.cs",
+      "source_sha256": "c50cb442a002a41647b2bf37f6d761187a9a32b44373a7b6153b48b6b9b56399",
+      "sha256": "ba790b4267a20f8623d1170640a3ab439cd1ebfa28af4ac05d3b20ca3a169cb8",
+      "transformations": []
+    },
+    {
+      "path": "host/device_controller.py",
+      "source": "host/device_controller.py",
+      "source_sha256": "34c19d6ed73d9cf12675c3148e0963d71333834eca51a54c58877c475d19b87d",
+      "sha256": "735c2d4a629bc5fafd1fe9e81b5ec587da8d8c9bcf4546919b294bd48de0887b",
+      "transformations": []
+    },
+    {
+      "path": "host/device_discovery.py",
+      "source": "host/device_discovery.py",
+      "source_sha256": "43b3122c456116eef4070b44b2f74c4e3203e2b8072e5903e68ebfeabaddb2ba",
+      "sha256": "980da5c135d6d29c947a62fa44bdd90227f072a1b3d98cf5e47c83ab9cd60dc1",
+      "transformations": []
+    },
+    {
+      "path": "host/device_settings.py",
+      "source": "host/device_settings.py",
+      "source_sha256": "84db7edc5c58f40e1aca033c3de0d026509a18671b19d86c836322b4a9ef3840",
+      "sha256": "e49552799e51cd6948e9a9785728e7d2705482ddf831c3e4925c3689d6f9c5a6",
+      "transformations": []
+    },
+    {
+      "path": "host/device_stdio.py",
+      "source": "host/device_stdio.py",
+      "source_sha256": "dcf1466cc40db02111548475a89f48b1e903ebfa27691f4abafe1f0f2e05f007",
+      "sha256": "40e46b0f02870316aff244378b1d713a348ef3a2df1595e48c14e4e3d13b170b",
+      "transformations": []
+    },
+    {
+      "path": "host/effects.py",
+      "source": "host/effects.py",
+      "source_sha256": "3ad0d0a86f2db57da7affeacf2ffed33d8effba25aa1802c3608963fdcb046fa",
+      "sha256": "67faf6e9c7a7b99abecff4c644e891328778de659d568b7918c6e1b0e8692261",
+      "transformations": []
+    },
+    {
+      "path": "host/equalizer.py",
+      "source": "host/equalizer.py",
+      "source_sha256": "7d55341965a1e27069940251cb561585ec0f3e1830674f773537e406a5a03056",
+      "sha256": "df413b82780b0c9ff9786452ebf209aa0cffe8cd2f5014093fb3ff4296f0f45e",
+      "transformations": []
+    },
+    {
+      "path": "host/profiles.py",
+      "source": "host/profiles.py",
+      "source_sha256": "4966e7aee6259d62945f5c391a220db197440aec35a48194f5a6e4b0fe5615fc",
+      "sha256": "f472738fc0e9c4fa0691832652f067d0e82a643f52f5fde2d8602fc6950d4778",
+      "transformations": []
+    },
+    {
+      "path": "host/protocol.py",
+      "source": "host/protocol.py",
+      "source_sha256": "87d41c8fea5bcc6e77cb666679237d16c668f9dfd2b5b86959759229e1d0b3f2",
+      "sha256": "52eae4e7eeeb71f1707227626ef870fdea665db9a8bc49b1c444dc651e93e5e3",
+      "transformations": []
+    },
+    {
+      "path": "host/rgb_session.py",
+      "source": "host/rgb_session.py",
+      "source_sha256": "b1a90394c38926b60688925b3f72a83aab5743353bd9889aa1ef7bc25d7af8bc",
+      "sha256": "3723e669a0e272364da393dffb893d494e9ac738179796099f51e5b59c3d43b9",
+      "transformations": []
+    },
+    {
+      "path": "host/rgb_worker.py",
+      "source": "host/rgb_worker.py",
+      "source_sha256": "0d64338b494e2e7289fc346f68f6128d3ca6a524ad1fe28439ebbc63631b37cc",
+      "sha256": "cb90359007a5f1ea51c71203ef28f7b2e52659a68342aff5f7925ce4c411e0c4",
+      "transformations": []
+    },
+    {
+      "path": "host/rgb_diagnostics.py",
+      "source": "host/rgb_diagnostics.py",
+      "source_sha256": "c19e0680b97b3df9b0ff925ef72d4bd9c04f6e8d11e6f4705d931820704a02ce",
+      "sha256": "69151edd5c953a51b15e826bbce4d33186d807280c032362ce9a7dcc54fd1907",
+      "transformations": []
+    },
+    {
+      "path": "host/windows_hid.py",
+      "source": "host/windows_hid.py",
+      "source_sha256": "e199d340f9c95d1cfe597000d501b1be66e5443574b423fdc528aabe920296a0",
+      "sha256": "8ca2ec8fda1138f545bb0d5c3920903079c1420b7b799eb6dfb28af09c385587",
+      "transformations": []
+    },
+    {
+      "path": "host/panel_server.py",
+      "source": "host/panel_server.py",
+      "source_sha256": "223593829cd418f14a64b30c45f3db53022bdc717f6dc63c4e42f269488e64f0",
+      "sha256": "4fbcaa4d1078b531dff7f0d6a9c4eb175a5781a20c7e46e77d019b5f1cc9811c",
+      "transformations": []
+    },
+    {
+      "path": "panel/index.html",
+      "source": "panel/index.html",
+      "source_sha256": "2dbb42ca25e18636422dd1680786a0e355c27b5a084c79574bf235049c08993b",
+      "sha256": "9ce8a2b11dcaa4040b2ec78f15560638e1d8b22a10333f842a27528733130d9e",
+      "transformations": []
+    },
+    {
+      "path": "panel/style.css",
+      "source": "panel/style.css",
+      "source_sha256": "8e4b662115fa96e102613de4f4ad21bc4c3c647b48bc3edcb61bbaa87cf279a1",
+      "sha256": "fcc9431d23e399431aeceb0ced656596e37d96ee3579077d469692b949abd519",
+      "transformations": []
+    },
+    {
+      "path": "panel/app.js",
+      "source": "panel/app.js",
+      "source_sha256": "5b4f71320a9afb02cbe93af3c89bf3e5c343c6d861dd19ba9458749d2ff44238",
+      "sha256": "4bcc86321b2edb8fc88bb99054b3883a8213017474b4451b62c0ce87eed27de9",
+      "transformations": []
+    },
+    {
+      "path": "optional-ai/neural_worker.py",
+      "source": "desktop/optional-ai/neural_worker.py",
+      "source_sha256": "55b4300848b61de237759607ee149901a810c3fb91466ed051f06127ed40dfb7",
+      "sha256": "833cdd86f325505414373966a81155267ccbc8a0444feea05ac9e3681ae82453",
+      "transformations": []
+    },
+    {
+      "path": "optional-ai/state_codec.py",
+      "source": "desktop/optional-ai/state_codec.py",
+      "source_sha256": "5d4a6dace955e57b366ddb8616ad209b6c58253cbe33b885ecec88ee6f92b969",
+      "sha256": "3e3c445243f2c4841792a928d3642a82e34e4046aaee9d3403c00406e0e1c714",
+      "transformations": []
+    },
+    {
+      "path": "desktop/assets/RenderHaloIcon.cs",
+      "source": "desktop/assets/RenderHaloIcon.cs",
+      "source_sha256": "aa47423a350b5a0e5f47de32344aad6e72b422b6d4a2a9cfe1ea5bbfdbebc7bb",
+      "sha256": "75088a68ddc88040299981f19f0e45cbfc834bae3f791096dd7d794c443b9ed0",
+      "transformations": []
+    },
+    {
+      "path": "desktop/app.manifest",
+      "source": "desktop/app.manifest",
+      "source_sha256": "5f3a8af9711ae446806214aa91fe78b94164c15aadd4912c3fd12176a19e1ece",
+      "sha256": "051a95efe967c6e683c6ece86a9a491fd1df3e8526b5290e23ddbffa2cce4a12",
+      "transformations": [
+        "Aligned public manifest with release4.1."
+      ]
+    },
+    {
+      "path": "diagnostics/hid_reject_summary.py",
+      "source": "diagnostics/hid_reject_summary.py",
+      "source_sha256": "69633935031dd22392f552f1f80622d86277cf1ce90e7a92412d89cd0ca64437",
+      "sha256": "abf01dfa79ff7328b07930571f9b05bca278aafa7efe9c72161ab0abd08ad285",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_device_controller.py",
+      "source": "tests/test_device_controller.py",
+      "source_sha256": "ffbf0ba8dd76830c05ae37e381e01df8c3d830e8dde0f6a41dee06daee6471e6",
+      "sha256": "b54837798c4fc98d79863c3acf1bfdefd70516143ecfc12b7d40e4ce873cb5ed",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_device_stdio.py",
+      "source": "tests/test_device_stdio.py",
+      "source_sha256": "baf0e106a21db75fed30d160324bcde15fa41a269b7c929fc4fb946a5650043b",
+      "sha256": "3562e3140f37271d21908dfa2f7f994911b9fd82c766eff0eb92d375e1bfaffc",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_profiles.py",
+      "source": "tests/test_profiles.py",
+      "source_sha256": "abf1ffdd1c96a50121a72334b3961e7c624687ec7081abc3d0a1fe56238ad55c",
+      "sha256": "6ddadd6b1cfecd565088f9f24f4714895abe7a721aef7fafea63240f07eac09a",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_effects.py",
+      "source": "tests/test_effects.py",
+      "source_sha256": "f0e24be07e50fd410b450062afae999eb634e901a92a334dfa52fa1dc5645001",
+      "sha256": "9af228cec2ec76e01870502f1872734c710dad180da02c8e110597f7fb82f98e",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_equalizer.py",
+      "source": "tests/test_equalizer.py",
+      "source_sha256": "912d22088af3c3fe5b3a20ba5e214c7b9e54baa4392add9528bcb80990374262",
+      "sha256": "9c547f339b3d9cc8401ce70b1bc77b6512fd700948628e2b7feb27ae517736da",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_rgb_worker.py",
+      "source": "tests/test_rgb_worker.py",
+      "source_sha256": "de065c2f9ce95cff4cafb7a585c11fb00b913988ffa4de0f0617cebf763fe8be",
+      "sha256": "68013e8c903770831c9abbc466b0a1406b2470ee29d4577f6014650c186118f3",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_rgb_session.py",
+      "source": "tests/test_rgb_session.py",
+      "source_sha256": "d2edd04df121a1320cf14055660de2dd5665cf67aecccca3619c3edc7a01fae3",
+      "sha256": "088156ab0a7fae803a80ce63d256a49a5fa08ba83dbb63ec948b9d834eba585f",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_panel_live.py",
+      "source": "tests/test_panel_live.py",
+      "source_sha256": "c29727b4826279f44b29201a8f54b2301bebf11468d418e12722ed10a6045b0b",
+      "sha256": "1aa44d5ae196133aa0cf5ebf1838ce3e5ffc4bb7a720da2295d8226475fafd85",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_handshake_notifications.py",
+      "source": "tests/test_handshake_notifications.py",
+      "source_sha256": "c9b8583a476493abd69969c49fb86d25802c23f5ca0ba5720e6c7ef2f48a6fa2",
+      "sha256": "ae5617ca2872b89f2c288d1dfa8a8f3c27c7274e084b09e72ac82b31c73379ad",
+      "transformations": []
+    },
+    {
+      "path": "tests/test_hid_reject_summary.py",
+      "source": "tests/test_hid_reject_summary.py",
+      "source_sha256": "6d389590d0f03359bc22bb3cfffefbe720a1018953ac491b770bd9f94e978e77",
+      "sha256": "a4a702ec89fb34a0978854cfc8b646d88c0c5c49edc3c400c18cba006d109631",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceEffectsChecks.cs",
+      "source": "desktop/tests/VoiceEffectsChecks.cs",
+      "source_sha256": "509ee5cce6ea1263fe8d9762ece6f4d7b8c3bf6e57a40c46015e011352ba5125",
+      "sha256": "ff2aa5de70c1b470671e8da1926c695caf747913d025f893ec0493ede7060703",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceAudioTests.cs",
+      "source": "desktop/tests/VoiceAudioTests.cs",
+      "source_sha256": "fa55aeb079094bac93a13684609d5db3bc8de835c2db0f3cbe2b357f3c357e39",
+      "sha256": "c6994b44786cf12328b1930650ab5d5f2e89e7f7b689ffdd3afcaffd369bfe4d",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceSystemMicrophoneTests.cs",
+      "source": "desktop/tests/VoiceSystemMicrophoneTests.cs",
+      "source_sha256": "60bf40661d32b8771f6b0e0b9e780b2679f6e9bac4c32bc17b5b08fa4a5cdfeb",
+      "sha256": "600ab9dc2b063e8c33c50841daedcae750a364fbb46def132e3059983a51ad0d",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceGlobalModeChecks.cs",
+      "source": "desktop/tests/VoiceGlobalModeChecks.cs",
+      "source_sha256": "63bf0fb1ba4f937f8aa0278b74cfa55d7f8ffda1d68c37193bf1751c5c01202d",
+      "sha256": "ec0eea2ad800dfa1933108117485a2d298e5b059fa89cf6185ad43b774e5573d",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceDeviceSelectionChecks.cs",
+      "source": "desktop/tests/VoiceDeviceSelectionChecks.cs",
+      "source_sha256": "a0409c831e27fad431690db2b57986269a50bf729b815415b99f32932a541a2c",
+      "sha256": "cf2e7c9cc423d1c43952bf4e5b9652d290b8dcad800c48bec6d19b94e201113b",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/AudioInputPresentationChecks.cs",
+      "source": "desktop/tests/AudioInputPresentationChecks.cs",
+      "source_sha256": "9b206069e4f6e764666be9ff0996d07fb5cad3e8ad2d464d1c5cab316b10a35c",
+      "sha256": "5ae0aed9aecf7318106f98e996aefd47f10bf2cc44405b6a6d2ab16c5aff23cf",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/HidRecoveryChecks.cs",
+      "source": "desktop/tests/HidRecoveryChecks.cs",
+      "source_sha256": "069799ccf42f2f9b2e74a7b1d41b67db0f7fa13cdf6196b857c8f68be2f2eeb4",
+      "sha256": "601081fe98e512069e6ed2aa6326960553a2cc8c7776debcc0c2db071f98e4da",
+      "transformations": []
+    },
+    {
+      "path": "desktop/tests/VoiceRadioSquelchChecks.cs",
+      "source": "desktop/tests/VoiceRadioSquelchChecks.cs",
+      "source_sha256": "5a0b3eb26ff65b56042767118701737073380d0d0b49464e6ad1864bcdc5dc27",
+      "sha256": "1f45d6ebc697289f920f4127ddf44b00f0d699c84d182a1024b6c2c11725f3a9",
+      "transformations": []
+    },
+    {
+      "path": "experimental/firmware/led_patch.s",
+      "source": "firmware/led_patch.s",
+      "source_sha256": "07a62e1ff7e9b223a92019d5aa6d9bcf483ca7a001f8b63a422a2bf9117b5691",
+      "sha256": "4b32d788d2e292364e355f042c9344f27691f9a98f5051508e6a240294612ed9",
+      "transformations": []
+    },
+    {
+      "path": "experimental/firmware/protocol_patch.s",
+      "source": "firmware/protocol_patch.s",
+      "source_sha256": "7311bfb68b8a81a97fc955161fd82735a957a43773d1e7cb7c5395d5aaaec589",
+      "sha256": "43e5cdbe3ec8b366b96cff0aea49b10a113a23a0bc2ff111e01feb4bcff48f75",
+      "transformations": []
+    },
+    {
+      "path": "experimental/firmware/build_patch.py",
+      "source": "firmware/build_patch.py",
+      "source_sha256": "82c30f5b4ba7e89b2388066e1f75b891a05d9a54a6034bdccebb1a4130b0989f",
+      "sha256": "99fe5c57ab4dd186e0481061a79990375614d521a093b24ece947eb374570e8e",
+      "transformations": [
+        "Removed private analysis/dependency paths and implicit stock fixture. Explicit original input required; no flasher/vendor image."
+      ]
+    },
+    {
+      "path": "experimental/firmware/memory-map.json",
+      "source": "firmware/memory-map.json",
+      "source_sha256": "7f0dc2c49694ab67ddc6a365a9b55178962682997e4ccbad65ec91303460404e",
+      "sha256": "bbe701c32e785f509a5ea52fc59f338fc919942950528c65c680cdb0c591ba76",
+      "transformations": []
+    },
+    {
+      "path": "experimental/firmware/protocol-spec.json",
+      "source": "firmware/protocol-spec.json",
+      "source_sha256": "8be5d9a457fd4fc911065184ff109c7fcb202e190b86829f6b12d8dcaf86090b",
+      "sha256": "a8d5437befbf83bfcf59103548c7aa70a7a3a98189eb9e167576e272ec6d6b69",
+      "transformations": []
+    },
+    {
+      "path": "host/__init__.py",
+      "source": "authored-public-packaging",
+      "sha256": "7ec2ac670fde0acde03ffac9e2365e00030970e595555fe2205288207cd229fc",
+      "transformations": []
+    },
+    {
+      "path": "diagnostics/__init__.py",
+      "source": "authored-public-packaging",
+      "sha256": "628e00af339c4950ba60c1e668b10352cfcac4976170302b8bcdb8132417ed5a",
+      "transformations": []
+    },
+    {
+      "path": "scripts/build.ps1",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "c24c346b8897a1fb147544279087e7d3ac28e8913b5abcf45b0093f88201b3b1"
+    },
+    {
+      "path": "scripts/run_python_tests.py",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "cb8fb561ba8091b340e5c86a74587e1eed50d98c7024eedf61fe4538193eac71"
+    },
+    {
+      "path": "scripts/test-python.ps1",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "29ff2fbbdae9dde1f3e3010d60621c06c01240391c423dd170a2ddcc4f34cead"
+    },
+    {
+      "path": "scripts/test-desktop.ps1",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "93a0979fa4af20c890a7e7fd1c557f1b38315388d6507e9e1b02ed6a45e47572"
+    },
+    {
+      "path": ".gitignore",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "cbe0d4e01f378459f91eb939297c261bd38b0a0ef9c295dcad9087b7edf1842a"
+    },
+    {
+      "path": ".gitattributes",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "894d69caa08a22ff886647033d81a4679a72741d545f0beca6edf34d8fd76986"
+    },
+    {
+      "path": "optional-ai/requirements.txt",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "8af23c92b58e09b970a27cb9358f64239b07ce011cd965243b081bc0f18e53da"
+    },
+    {
+      "path": "experimental/firmware/requirements.txt",
+      "source": "authored-public-packaging",
+      "transformations": [],
+      "sha256": "4518001b9983056605059254f6b5a619f5ad37555adb5c7bf455fd8dd1ea954a"
+    }
+  ],
+  "excluded": [
+    {
+      "paths": [
+        "vendor-stage/**",
+        "reference/**",
+        "runtime-source/**",
+        "hardware/**",
+        "profiles/**",
+        "logs/**",
+        "build/**",
+        "desktop/build/**",
+        "tests/fixtures/**"
+      ],
+      "reason": "Vendor material, captures, personal state or generated artifacts."
+    },
+    {
+      "paths": [
+        "**/*.bin",
+        "**/*.raw",
+        "**/*.exe",
+        "**/*.dll",
+        "**/*.pdb",
+        "**/*.wav",
+        "**/*.ogg",
+        "**/*.mp3",
+        "**/*.flac",
+        "**/*.pyc",
+        "**/*.vst3",
+        "**/*.onnx",
+        "**/*.safetensors",
+        "**/*.pt",
+        "**/*.pth"
+      ],
+      "reason": "No firmware payloads, runtime/plugin/model binaries, compiled artifacts or voice recordings."
+    },
+    {
+      "paths": [
+        "host/installer.py",
+        "host/vendor_stage.py",
+        "host/stock_server.py",
+        "host/candidate_server.py",
+        "host/live_session.py",
+        "host/container_format.py",
+        "host/autostart.py",
+        "host/trace_audit.py",
+        "tests/test_panel_server.py",
+        "desktop/package*.py"
+      ],
+      "reason": "Legacy flashing/vendor-repackaging, external workspace dependencies or fixture-coupled material omitted."
+    }
+  ],
+  "privacy_note": "Generic protocol/register constants and clearly synthetic test endpoints/serials are code, not captured device identifiers. No actual device instance path or serial is included.",
+  "firmware_note": "Experimental ASM is project-authored; builder contains short expected instruction signatures and offsets to reject a wrong user-supplied base. No stock image or flashing utility. Rights review is separate from technical audit.",
+  "validation": {
+    "public_source_compile": "passed; scripts/build.ps1, output outside public tree; application not started",
+    "desktop_mock_suites": 8,
+    "desktop_mock_assertions": 326,
+    "python_tests": 116,
+    "python_tests_result": "passed; ephemeral 127.0.0.1 test server allowed; no external network",
+    "device_audio_registry_access_during_checks": false,
+    "third_party_binaries_firmware_models_profiles_included": false,
+    "known_private_identifier_and_credential_pattern_scan": "passed",
+    "limits": "Technical curation and build checks are not a legal rights clearance or hardware compatibility guarantee."
+  }
+}
