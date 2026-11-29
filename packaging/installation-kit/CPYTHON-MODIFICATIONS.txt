@@ -1,0 +1,3 @@
+CPython3.15.2 embedded amd64. Source archive from python.org.
+Binary files unchanged. python315._pth appends relative ..\host for Maono Pro controller imports.
+Original LICENSE.txt retained in full.

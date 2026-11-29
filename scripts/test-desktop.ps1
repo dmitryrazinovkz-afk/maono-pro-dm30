@@ -15,7 +15,8 @@ $maonoTests = @(
     @{file='VoiceDeviceSelectionChecks.cs';main='ZzzverDM30.VoiceDeviceSelectionChecks';output='file'},
     @{file='AudioInputPresentationChecks.cs';main='AudioInputPresentationChecks';output='none'},
     @{file='HidRecoveryChecks.cs';main='HidRecoveryChecks';output='none'},
-    @{file='VoiceRadioSquelchChecks.cs';main='ZzzverDM30.VoiceRadioSquelchChecks';output='directory'}
+    @{file='VoiceRadioSquelchChecks.cs';main='ZzzverDM30.VoiceRadioSquelchChecks';output='directory'},
+    @{file='VoicePanel5Checks.cs';main='V5PanelChecks';output='directory'}
 )
 foreach ($maonoTest in $maonoTests) {
     $maonoName = [IO.Path]::GetFileNameWithoutExtension($maonoTest.file)

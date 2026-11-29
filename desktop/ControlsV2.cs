@@ -52,9 +52,9 @@ namespace ZzzverDM30
             FlatStyle=FlatStyle.Flat;FlatAppearance.BorderSize=0;Font=Theme.Font(9);ForeColor=Theme.Text;BackColor=Theme.Input;Cursor=Cursors.Hand;
             SetStyle(ControlStyles.UserPaint|ControlStyles.OptimizedDoubleBuffer|ControlStyles.AllPaintingInWmPaint|ControlStyles.ResizeRedraw,true);
         }
-        protected override void OnMouseEnter(EventArgs e){hover=true;Invalidate();base.OnMouseEnter(e);}
-        protected override void OnMouseLeave(EventArgs e){hover=false;Invalidate();base.OnMouseLeave(e);}
-        protected override void OnEnabledChanged(EventArgs e){base.OnEnabledChanged(e);Invalidate();}
+        protected override void OnMouseEnter(EventArgs e){hover=true;Invalidate(true);base.OnMouseEnter(e);}
+        protected override void OnMouseLeave(EventArgs e){hover=false;Invalidate(true);base.OnMouseLeave(e);}
+        protected override void OnEnabledChanged(EventArgs e){base.OnEnabledChanged(e);Invalidate(true);}
         protected override void OnPaint(PaintEventArgs e)
         {
             e.Graphics.SmoothingMode=SmoothingMode.AntiAlias;e.Graphics.Clear(Parent==null?Theme.Bg:Parent.BackColor);
@@ -182,6 +182,28 @@ namespace ZzzverDM30
         }
     }
 
+    internal sealed class MeterCaption : Label
+    {
+        string valueText="";
+        public MeterCaption()
+        {
+            AutoSize=false;Height=26;Dock=DockStyle.Top;TextAlign=ContentAlignment.MiddleLeft;
+            Font=Theme.Font(10);BackColor=Color.Transparent;ForeColor=Theme.Text;
+            SetStyle(ControlStyles.OptimizedDoubleBuffer|ControlStyles.AllPaintingInWmPaint,true);
+        }
+        public string ValueText
+        {
+            get{return valueText;}
+            set{string next=value??"";if(next==valueText)return;valueText=next;Invalidate();}
+        }
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            if(valueText.Length>0)TextRenderer.DrawText(e.Graphics,valueText,Font,ClientRectangle,Theme.Pink,
+                TextFormatFlags.Right|TextFormatFlags.VerticalCenter|TextFormatFlags.SingleLine|TextFormatFlags.NoPrefix);
+        }
+    }
+
     internal sealed class LevelMeter : Control
     {
         public double Level;public bool HasValue;public int SegmentCount=24;
@@ -194,4 +216,4 @@ namespace ZzzverDM30
             for(int i=0;i<count;i++)using(var path=Theme.Round(new RectangleF(i*(width+gap),y,width,height),2))using(var brush=new SolidBrush(i<active?Theme.Pink:Theme.Line))e.Graphics.FillPath(brush,path);
         }
     }
-}
+}

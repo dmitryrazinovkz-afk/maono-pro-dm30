@@ -28,6 +28,44 @@ PROJECT = Path(__file__).resolve().parents[1]
 MAX_LINE = 16384
 
 
+def _default_controller_factory():
+    # Descriptor validation is a local explicit gate, not a device probe.
+    try:
+        from .frame_v2_adapter import (load_known_firmware, DESCRIPTOR_NAME,
+                                      SequenceCounter, frame_v2_factory)
+    except ImportError:
+        from frame_v2_adapter import (load_known_firmware, DESCRIPTOR_NAME,
+                                     SequenceCounter, frame_v2_factory)
+    known = load_known_firmware(PROJECT / "logs" / DESCRIPTOR_NAME)
+    sequence = SequenceCounter() if known is not None else None
+    # Check once in DeviceSession construction, never in the HID/frame loop.
+    wrapper = None
+    try:
+        enabled = (PROJECT / "logs/rgb-frame-trace.enabled").is_file()
+    except OSError:
+        enabled = False
+    if enabled:
+        try:
+            try:
+                from .rgb_transport_trace import traced_factory
+            except ImportError:
+                from rgb_transport_trace import traced_factory
+            wrapper = traced_factory
+        except Exception:
+            pass  # Optional diagnostics must not prevent normal control.
+
+    def construct(path, profile):
+        transport = _native_factory(path)
+        if wrapper is not None:
+            transport = wrapper(transport, PROJECT / "logs/rgb-frame-trace.jsonl")
+        if known is not None:
+            # Outer adapter transforms before the inner trace/native write.
+            # Trace therefore records the actual v2 wire bytes, never v1 intent.
+            transport = frame_v2_factory(transport, sequence)
+        return DeviceController(transport, profile)
+    return construct
+
+
 class DeviceSession:
     def __init__(self, profile_path=None, *, discover=discover_device_paths,
                  controller_factory=None, clock=time.perf_counter):
@@ -35,8 +73,7 @@ class DeviceSession:
         self.profile = self.store.load()
         self.saved_profile = self.profile if self.store.path.is_file() else None
         self._discover = discover
-        self._factory = controller_factory or (
-            lambda path, profile: DeviceController(_native_factory(path), profile))
+        self._factory = controller_factory or _default_controller_factory()
         self._clock = clock
         self._started_at = clock()
         self._lock = threading.RLock()

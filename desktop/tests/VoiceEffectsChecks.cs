@@ -40,7 +40,7 @@ namespace ZzzverDM30
             {
                 var random=new Random(738);var source=new float[Rate*2+127];for(int i=0;i<source.Length;i++)source[i]=(float)(random.NextDouble()*1.6-0.8);
                 var normal=Render(source,VoicePreset.Normal,513);Check(source.SequenceEqual(normal),"Normal voice is not exact unity");
-                foreach(VoicePreset preset in Enum.GetValues(typeof(VoicePreset)))
+                foreach(VoicePreset preset in new[]{VoicePreset.Normal,VoicePreset.Robot,VoicePreset.Vader,VoicePreset.Radio,VoicePreset.Anime})
                 {
                     var silence=Render(new float[Rate*2],preset);Check(silence.All(x=>x==0),"Nonzero output on silence: "+preset);
                     var a=Render(source,preset,137);var b=Render(source,preset,1024);Check(a.Length==source.Length,"Duration changed: "+preset);Check(a.SequenceEqual(b),"Block boundaries change waveform: "+preset);

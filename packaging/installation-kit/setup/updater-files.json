@@ -1,0 +1,370 @@
+{
+  "kind": "Hashes and relative paths only; user supplies all vendor files.",
+  "files": [
+    {
+      "path": "AudioRecorder_Core.dll",
+      "bytes": 80384,
+      "sha256": "5d395beea60966c13a67cf6252cc967a60d73fa5b15e62dc754c2510c0c3361d"
+    },
+    {
+      "path": "AudioRecorder_Qt.dll",
+      "bytes": 50176,
+      "sha256": "b5b6504d73916040c1d3b5982f15d2346ea7ece91be3f97c6266bdc3588b4726"
+    },
+    {
+      "path": "Maono Link2.0.exe",
+      "bytes": 25326656,
+      "sha256": "81e07ba732858d0dab03b05744faa1e6c39ca829cda597611ed9326f63d4b462"
+    },
+    {
+      "path": "MaonoControlStandard.dll",
+      "bytes": 1745472,
+      "sha256": "a372e3da53cb9ddf03b809a730147bcf6a16ef487c02324dde97507eae68366c"
+    },
+    {
+      "path": "Qt6Core.dll",
+      "bytes": 6087832,
+      "sha256": "f0ccc66f9496c6ad1075fc08466bb0ccd7b9f3ee014292dd5036c8fcc2018e72"
+    },
+    {
+      "path": "Qt6Gui.dll",
+      "bytes": 9233048,
+      "sha256": "7bf2863d491430da8d08e396f6b255afd7696166697b5d089137bc63cb46faac"
+    },
+    {
+      "path": "Qt6Multimedia.dll",
+      "bytes": 899736,
+      "sha256": "aade18a5eb1142c111ad10e5c84988a578d7435b4d8ee581047d2585e8718e67"
+    },
+    {
+      "path": "Qt6Network.dll",
+      "bytes": 1772184,
+      "sha256": "6da1755bf7ffeef5d42da0a0b7b32d088b5b947288698a9e19f90faf218918b8"
+    },
+    {
+      "path": "Qt6Svg.dll",
+      "bytes": 515224,
+      "sha256": "1228eb1cd6bce4b0c1703b1e2dad4c4cfe814f4f0d4c92e5a78010c4e45dcada"
+    },
+    {
+      "path": "Qt6Widgets.dll",
+      "bytes": 6502040,
+      "sha256": "413b6fee48a2a6c7b864057ce172308189a8a4e74642a03dbf7a64d0e7548e7c"
+    },
+    {
+      "path": "View_Equalizer.dll",
+      "bytes": 4588096,
+      "sha256": "db6aeaccbef56657ba83853b884a4dba79a0e93ac275eb968f22d22ed9c8b6d4"
+    },
+    {
+      "path": "View_EqualizerSimlifyMode.dll",
+      "bytes": 4536896,
+      "sha256": "fdd3ce5acd5d2a5524d33f73b7bd7f2355f06cae9ea0078f3d643c5e06e50318"
+    },
+    {
+      "path": "avcodec-61.dll",
+      "bytes": 13418648,
+      "sha256": "1d5639217bc831f455779244aa8bd43700ea149592105f5a3cb1d9b0caac7467"
+    },
+    {
+      "path": "avformat-61.dll",
+      "bytes": 2564760,
+      "sha256": "272618d753471cdeb1eea41544519a63e3833ef1474f3cdda7dab7f84155948a"
+    },
+    {
+      "path": "avutil-59.dll",
+      "bytes": 1154200,
+      "sha256": "ae23a4d529d4ffb0cd57460df076a219c4171f02d15f476067ab1e43536f390f"
+    },
+    {
+      "path": "config.ini",
+      "bytes": 74,
+      "sha256": "5e65fe9ed07358192ea963e1d916f22e85cfe8797ed820323b7ac2e316a3a4b6"
+    },
+    {
+      "path": "iconengines/qsvgicon.dll",
+      "bytes": 77976,
+      "sha256": "bc2193ee257c345d1c31133bae4d27b7a3df0137275d32bafdcfb51cd9c79358"
+    },
+    {
+      "path": "imageformats/qgif.dll",
+      "bytes": 47768,
+      "sha256": "ed0e28a910d0e03073da287ed33cae5a7d06cb6f82cb5bf9df5adf49d6ae6894"
+    },
+    {
+      "path": "imageformats/qicns.dll",
+      "bytes": 54936,
+      "sha256": "c741edeeda0eebbdc641bf0d190c5f97da13ec1bac5630b0d37d4dec152548fa"
+    },
+    {
+      "path": "imageformats/qico.dll",
+      "bytes": 46232,
+      "sha256": "a58f59a6b7f95c3902f738e56e8f72fc72fb48cf76d220e97dd067dbcf2d3199"
+    },
+    {
+      "path": "imageformats/qjpeg.dll",
+      "bytes": 574104,
+      "sha256": "2863940aba4c0e4908d3893d7d8b0ffa43539d1ed463fd5b7f6bc62b04282f8c"
+    },
+    {
+      "path": "imageformats/qsvg.dll",
+      "bytes": 39064,
+      "sha256": "0af40394be65d34e8853ecc1d0a829c083378f3b3bdfaa3f143b3f4abf1951cb"
+    },
+    {
+      "path": "imageformats/qtga.dll",
+      "bytes": 38552,
+      "sha256": "a5ed7289f98fb2bd8735edf375e8aa791c4c84d3e42750fa82bcb9c82e1f4814"
+    },
+    {
+      "path": "imageformats/qtiff.dll",
+      "bytes": 439448,
+      "sha256": "b9cee80c59b6e464383065b0205379e6210228bafdc749c24859c5ff0ad1cf65"
+    },
+    {
+      "path": "imageformats/qwbmp.dll",
+      "bytes": 37016,
+      "sha256": "def78408ee49dd14a7a6a569e1dad613e10673a884ddf4f58f2a07f2a1e3bbbd"
+    },
+    {
+      "path": "imageformats/qwebp.dll",
+      "bytes": 551064,
+      "sha256": "ab68ebe5bbcff86918ead6bdcd0f440afefc480f72ec0107dae297663b97909a"
+    },
+    {
+      "path": "legacy.dll",
+      "bytes": 122944,
+      "sha256": "f22f2cbb1ac4d2acd591d7e80852c694f77fbd3995c013600bc663d89f080fed"
+    },
+    {
+      "path": "libcrypto-3-x64.dll",
+      "bytes": 5364800,
+      "sha256": "092e41ce129823859c089c352248e5f2dcf5e19fa038c1bbdc38a94982d9fb55"
+    },
+    {
+      "path": "msvcp140.dll",
+      "bytes": 568648,
+      "sha256": "1fd3746a226450a4f6f49bcac1379e2d8fe0d786cc71e8cd6ce51801fbea0d9d"
+    },
+    {
+      "path": "msvcp140_1.dll",
+      "bytes": 29000,
+      "sha256": "911bd05654e02a2af9872da2d52f43bc34a9488083f9f71a2f62291832f63662"
+    },
+    {
+      "path": "msvcp140_2.dll",
+      "bytes": 260936,
+      "sha256": "2ecbaa67f4dbd9fd2373d8704fd1cd65edee4ee5cfe79e50cbf93123161a38de"
+    },
+    {
+      "path": "multimedia/ffmpegmediaplugin.dll",
+      "bytes": 512664,
+      "sha256": "8847e7543703acd97fc0a5c3782a0f5d4ee8dd16568adc2d1409a02927f04fe9"
+    },
+    {
+      "path": "multimedia/windowsmediaplugin.dll",
+      "bytes": 297112,
+      "sha256": "95ac7d3a6a1ddeb3ac8143441205cd0e19bfbb010ca49551a4dc7f9a18497244"
+    },
+    {
+      "path": "networkinformation/qnetworklistmanager.dll",
+      "bytes": 71320,
+      "sha256": "959a6e218f810b1e406a316b37fad4d44aad45796c2be766df3a93f9e9ff3bea"
+    },
+    {
+      "path": "platforms/qwindows.dll",
+      "bytes": 911000,
+      "sha256": "eeecf7a66e66fe8c846f6b4f541ceb9f4e643699cae4ff565240bced693da19d"
+    },
+    {
+      "path": "sndfile.dll",
+      "bytes": 494144,
+      "sha256": "bf65352aeb9f10b4156b682756a6b6578e178559fee97863cda40fd153c1e6b2"
+    },
+    {
+      "path": "styles/qmodernwindowsstyle.dll",
+      "bytes": 212120,
+      "sha256": "35c0cba7e7a5ed5b8d7cfa6c9fb9b78aa9e7cb2d3c92c5cf8a3548a835b84e11"
+    },
+    {
+      "path": "swresample-5.dll",
+      "bytes": 243864,
+      "sha256": "2d9ede9555696fa375209d22a452e4ff780bba800d1bdab791d787f431810fed"
+    },
+    {
+      "path": "swscale-8.dll",
+      "bytes": 711832,
+      "sha256": "dbb2614a2e098981eaae8ebe0c4a322746dba1c1e77a6a9d573bba977f0440e5"
+    },
+    {
+      "path": "tls/qcertonlybackend.dll",
+      "bytes": 102040,
+      "sha256": "5243c9cd28deabe3d269830ee14e62451074e1b70f85e41b43e594edc3114eb8"
+    },
+    {
+      "path": "tls/qschannelbackend.dll",
+      "bytes": 254616,
+      "sha256": "268800c2a1bc19d47af84e4f30bda13d9a3ad5dab3d9a5402bd1a7fe336f055d"
+    },
+    {
+      "path": "translations/qt_ar.qm",
+      "bytes": 172037,
+      "sha256": "22c666ef81f17d9d70d65b71e730f78a879de16fdc4ba3a02c0258de8bb0b3b1"
+    },
+    {
+      "path": "translations/qt_bg.qm",
+      "bytes": 249759,
+      "sha256": "48b7b08123d464f34da8df3482611893d25f71ce92e5d59e8c9668d37f8007df"
+    },
+    {
+      "path": "translations/qt_ca.qm",
+      "bytes": 338431,
+      "sha256": "9b880c941a14e8954ef1937a253f283c1ac46b39a5693866e8f9ae19e68326e4"
+    },
+    {
+      "path": "translations/qt_cs.qm",
+      "bytes": 190560,
+      "sha256": "b1078601807d3938c6acfa1cd0c762094fa76c2d276cda61c910fc0b643708db"
+    },
+    {
+      "path": "translations/qt_da.qm",
+      "bytes": 265100,
+      "sha256": "80692b063f4aff4d6ad98de649898b9b51aec221e6c69656feb5940bb9ac9cf4"
+    },
+    {
+      "path": "translations/qt_de.qm",
+      "bytes": 361817,
+      "sha256": "7b274efb0f42a1dcebb5f37e42d28547945c1e98a257b4c37c9ea9d253fa854d"
+    },
+    {
+      "path": "translations/qt_en.qm",
+      "bytes": 33,
+      "sha256": "494ac9a2b2cb2fdeced353f4a9f898ed8dcf616e9bc667438c62681e3f7f79cf"
+    },
+    {
+      "path": "translations/qt_es.qm",
+      "bytes": 252861,
+      "sha256": "14c41e84313a8df4d6ac45e250442826c5358121bef35c32661a13bb5febf4df"
+    },
+    {
+      "path": "translations/qt_fa.qm",
+      "bytes": 189261,
+      "sha256": "e1252e8374bb13b5c373ee1e7c95f6f2f20cfa387982b90cb893155777a24d5c"
+    },
+    {
+      "path": "translations/qt_fi.qm",
+      "bytes": 259559,
+      "sha256": "318aca688c5ce84e7f7bdb63765a52b10830c5c3a22244eed75c5960f58b1520"
+    },
+    {
+      "path": "translations/qt_fr.qm",
+      "bytes": 226558,
+      "sha256": "e6fdba8b89eaab41a81ca17037d5e446283011ff1ccc7bc1950d02c24819d5e3"
+    },
+    {
+      "path": "translations/qt_gd.qm",
+      "bytes": 189580,
+      "sha256": "63b439dd44139aa3aed54c2ebe03fa9bc77f22c14ed8fba8eff2608445bb233d"
+    },
+    {
+      "path": "translations/qt_he.qm",
+      "bytes": 138690,
+      "sha256": "e1ebca16afe8994356f81ca007fbdb9ddf865842010fe908923d873b687cad3f"
+    },
+    {
+      "path": "translations/qt_hr.qm",
+      "bytes": 224679,
+      "sha256": "6616a7d9ef89bc869172c87df1fe03fc23eadbbddb3c0503eefe6437cb503c70"
+    },
+    {
+      "path": "translations/qt_hu.qm",
+      "bytes": 320924,
+      "sha256": "3b8bb98862061c2c5867da0f656c69475146f7ca363380002058f03d707dac91"
+    },
+    {
+      "path": "translations/qt_it.qm",
+      "bytes": 178284,
+      "sha256": "66c3b4928769d10154dd4e35522d50526acf9ba3ce83154796d7517539b865c7"
+    },
+    {
+      "path": "translations/qt_ja.qm",
+      "bytes": 191193,
+      "sha256": "1ff7724b94b0ff1d0ee0adaaf6ee8c2afcedeb8ed78048249b71735ea8b7a571"
+    },
+    {
+      "path": "translations/qt_ka.qm",
+      "bytes": 325588,
+      "sha256": "bf92e1f8fc36ef39d9b0d5b64a5ecdac575dcd12ded0d364b94632a7402e7a81"
+    },
+    {
+      "path": "translations/qt_ko.qm",
+      "bytes": 225458,
+      "sha256": "7310f8966bf826472b50356b49f030dff81d59660db4454fa3655c36f91e042a"
+    },
+    {
+      "path": "translations/qt_lv.qm",
+      "bytes": 207499,
+      "sha256": "d87cb760d1864772e28190ba1539821eaa7963e18c6d021f43f2bb1f01ed9b9a"
+    },
+    {
+      "path": "translations/qt_nl.qm",
+      "bytes": 291883,
+      "sha256": "2ca8ac0443343374f50229d93feff3c3a420897de725e419adf36922e798bd72"
+    },
+    {
+      "path": "translations/qt_nn.qm",
+      "bytes": 210630,
+      "sha256": "73f3ffee2c9a296b9c5f4e962a672f910c9150d924e6ab00cb3c7f002610e15f"
+    },
+    {
+      "path": "translations/qt_pl.qm",
+      "bytes": 249957,
+      "sha256": "e5369fa77cc54cf40514b4d2400344deb7f66d6ecf3c77105b3c7b6eefc55486"
+    },
+    {
+      "path": "translations/qt_pt_BR.qm",
+      "bytes": 305921,
+      "sha256": "ccaee76cfb6ee4fcf5ecd3199df788952289f71079aa9abd905cb23193d74dcf"
+    },
+    {
+      "path": "translations/qt_ru.qm",
+      "bytes": 301547,
+      "sha256": "7a229bdeae2331f81ee1f52a68510bf68331b6e33b483ccd10e3c72bb84408e2"
+    },
+    {
+      "path": "translations/qt_sk.qm",
+      "bytes": 184222,
+      "sha256": "63072516f96815ce7ce870a8f83e9faafed8dcb2fb1a79c076f9be7e53f74ed9"
+    },
+    {
+      "path": "translations/qt_tr.qm",
+      "bytes": 274877,
+      "sha256": "3f64c9ab214e6d3c65a846fbed14462c468073c5532d16428d7298e7b29e5a33"
+    },
+    {
+      "path": "translations/qt_uk.qm",
+      "bytes": 258845,
+      "sha256": "4d9661eecef857bf43476b2070fef60be5bdbf4e00e8ecf57234cf22f57dc0db"
+    },
+    {
+      "path": "translations/qt_zh_CN.qm",
+      "bytes": 220645,
+      "sha256": "16203df27a1624c355867c1b66d25a1a65e820933e801932db00140e193209c1"
+    },
+    {
+      "path": "translations/qt_zh_TW.qm",
+      "bytes": 136587,
+      "sha256": "c39c4cd7b841f634618fc00935297b782b597b4ec8baf767e87ab8b2ff1ec095"
+    },
+    {
+      "path": "vcruntime140.dll",
+      "bytes": 113480,
+      "sha256": "06ac7efae5773de03b6eaf155d9887bf13411b4249556825b42681985bed11e8"
+    },
+    {
+      "path": "vcruntime140_1.dll",
+      "bytes": 42824,
+      "sha256": "980d71fbb50541997e2bb7a239837e42ba1ba9272e7b17980868d36b26f53466"
+    }
+  ]
+}

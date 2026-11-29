@@ -1,531 +1,896 @@
 {
-  "scope": "Curated project-owned public sources. sha256 identifies the published UTF-8 file; source_sha256 records the original local input. Documentation and media are outside this source manifest.",
+  "scope": "Curated project-owned Maono Pro5.2.1 public sources. sha256 identifies each published UTF-8 file; source_sha256 records its owning local input. Documentation/media are outside this source manifest.",
   "included": [
     {
       "path": "desktop/ZzzverDM30.cs",
       "source": "desktop/ZzzverDM30.cs",
-      "source_sha256": "7a345e1107f64ee330d8eba9ed7031a2a2080fc6771c1e711b3a82b6fde9f88b",
-      "sha256": "8c217ddefc7c0665a844bd4dd9645a8425b7fb0daba1a8d46574dfbf06ba053a",
+      "source_sha256": "579d7cb90419b717671f2918e3e276667bce8ecfd9477fbc72b7a56567f3bab4",
+      "sha256": "eeef5de1dc2698b24df476cd2de391c5684ee93e6683bcbba5aa79f3436d7d0e",
       "transformations": [
-        "Removed developer-specific Codex runtime fallback. Explicit external Python configuration remains.",
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources.",
+        "Removed developer-specific Codex runtime fallback. Explicit external Python configuration remains."
       ]
     },
     {
       "path": "desktop/ControlsV2.cs",
       "source": "desktop/ControlsV2.cs",
-      "source_sha256": "ef789fe042e87e4c36dc5d392008016a58cab5fe639dc2d5fc92d391184b1c73",
-      "sha256": "77a61a52e154788a08edb10ba4151bfc8871f235899e2278961f50f78aa400be",
+      "source_sha256": "77ad01168f0d0f2d707f5a7373a5e6bee9be4b6b02d5112aea2aaf742a7412a5",
+      "sha256": "642b5f141b6065c6bf529d23d03d6e37307cbcc1f28a1a5087a21a2388ce33fb",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/SoundEditors.cs",
       "source": "desktop/SoundEditors.cs",
       "source_sha256": "d3869ff64429910ff0358879319449da6842cafa4bf3b2d8d7c6360d71da9b0b",
-      "sha256": "b91fa24b65fc3c41a30f6dbfaf11b49f7e75336b31f756b2fee3dbe9d3e37140",
+      "sha256": "02bc369966246f903420c3894ba857a308e957bbf148fd409d7caf16df2cb8d3",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/SettingHelp.cs",
       "source": "desktop/SettingHelp.cs",
       "source_sha256": "39fe91fd32e6b25e269b760047e09ccb687bf10edc1666771fe0c1c1f6a047e0",
-      "sha256": "acad079dda230ccdf53cd525460d8a7718ebe8bf3fc95a43b0d7815536f52962",
+      "sha256": "8d58b551aa7b7fdfb4abd352e68b25fd3c11422332fc09d139f8c1b4977220c0",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/AppStartup.cs",
       "source": "desktop/AppStartup.cs",
       "source_sha256": "ea9c91e68bdfba3f5b03352e2f9eb76c974df73386d3034e5071a7a3b5753063",
-      "sha256": "6f62e2ca35e3bba8c27d017431c375bf933c76c5b7dd3bad62b10e406e62f6e6",
+      "sha256": "ea9c91e68bdfba3f5b03352e2f9eb76c974df73386d3034e5071a7a3b5753063",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/ThinScrollPanel.cs",
       "source": "desktop/ThinScrollPanel.cs",
       "source_sha256": "5205f2e68d6eb96d2072a51704acc3601bdaaffd664bdc825809b3822aa52f64",
-      "sha256": "28f6e3fbe6472893cf0f63334a9c72c0bbc813bdc774ccc519a60f2c7bc62796",
+      "sha256": "9cf1e76c845f8e67babe57957f14bb20c9f3222d14f7bbad8ea5ed30af6d50f1",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/WindowChrome.cs",
       "source": "desktop/WindowChrome.cs",
       "source_sha256": "65db3fa0555707ffaf9cce6b1ef0ae4ad1e7ca1ae77ad96f336110a635b77b03",
-      "sha256": "44b3454debb53bb2784244d0d5c07c28418bb60bbc8ac894c1a8cdd9b0af887d",
+      "sha256": "65db3fa0555707ffaf9cce6b1ef0ae4ad1e7ca1ae77ad96f336110a635b77b03",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/InfoTip.cs",
       "source": "desktop/InfoTip.cs",
       "source_sha256": "a7212dd71e5d813bdd888f4d661c430cfd87cceaebed6dce2015049e0ebca338",
-      "sha256": "4caa640092346e21be757c8d7bd7fa33ac57a6e280bd5dfd8a29f84af286d622",
+      "sha256": "a7212dd71e5d813bdd888f4d661c430cfd87cceaebed6dce2015049e0ebca338",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/VoiceEffects.cs",
       "source": "desktop/VoiceEffects.cs",
-      "source_sha256": "a280f47655b2eff2c4ac873c281fcd03c78d0d008803ee9eb68a5ce5aa06eb7c",
-      "sha256": "3aff0a7ad4c4adbe9cf3b17fbbeba605c905709c5309fd3bd7620842ebb12d0e",
+      "source_sha256": "416635471eee182e0ad872a1b193fbeb43bcbbb969d6842bff6450c7f3360618",
+      "sha256": "b029a2a6084b5057318a4243b8c00da7ef18d7cfdd54bd52033c23dbe2dbea7c",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/VoiceAudio.cs",
       "source": "desktop/VoiceAudio.cs",
       "source_sha256": "24fde231a4e3eb2000c1b19e90ee3b9145eb9cc4ee2b6e5e1df0be148072b2ef",
-      "sha256": "d8fbe9d232e732b25ca57db275aa3d97e61cde63c51b73e60e5634600c8debc0",
+      "sha256": "24fde231a4e3eb2000c1b19e90ee3b9145eb9cc4ee2b6e5e1df0be148072b2ef",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/VoiceSystemMicrophone.cs",
       "source": "desktop/VoiceSystemMicrophone.cs",
       "source_sha256": "c7f46275cd051523e255b2b7a910cbfc72fd7b4c9370f59f80c089187a79f464",
-      "sha256": "415a1c4078560011604aee3ba0d4ea9c466d97f6f837365b0b65eda30d711afa",
+      "sha256": "c7f46275cd051523e255b2b7a910cbfc72fd7b4c9370f59f80c089187a79f464",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/VoicePanel.cs",
       "source": "desktop/VoicePanel.cs",
-      "source_sha256": "5c230764e4a0d651fa3c41b9cc1ab71fabdf6c92bf6172b43c819b5c13261591",
-      "sha256": "7b095bac82292c6681ac90a3711e2cc9887fcab580059509b08984744be19363",
+      "source_sha256": "e3c02512fb6564f62893c90797977fcee16ab28f337ec086d787f44caef4949a",
+      "sha256": "bbd455e1c52f877feb75e7f7e1b34c4d83ec59e864db3550107c382f95417cab",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/NeuralVoiceBridge.cs",
       "source": "desktop/NeuralVoiceBridge.cs",
-      "source_sha256": "00686b071baea7a32da7a3e69ec1b6a45627285b0b44bd453ec39bd5b0daaa24",
-      "sha256": "89349432533a4e95abf9184abff56d535f1cf90ead924ad4621e6d178f8b273d",
+      "source_sha256": "dd8a50344859e8bd4f6a52dd7e3f6d0ace1a97310d85c2d27ea37e268d6f5051",
+      "sha256": "2c3ce2b332005ad6de353a0603c892c293cbfb32b6fe61c4ff66a232e1801195",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/AudioInputPresentation.cs",
       "source": "desktop/AudioInputPresentation.cs",
       "source_sha256": "418a3f42954f7aa1da3591477a35b33da32a6a682ddebdb4203c0f10a7b320f0",
-      "sha256": "d4450b34bd92a2747ec0648d50c8f038209923da8d87aaf8a2efd5cc0a614a95",
+      "sha256": "418a3f42954f7aa1da3591477a35b33da32a6a682ddebdb4203c0f10a7b320f0",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/HidRecoveryPolicy.cs",
       "source": "desktop/HidRecoveryPolicy.cs",
-      "source_sha256": "c50cb442a002a41647b2bf37f6d761187a9a32b44373a7b6153b48b6b9b56399",
-      "sha256": "53feca3a75f72842ab21fda176079aadf09443b4954c97a394436d1904866845",
+      "source_sha256": "e55bd43524117c7429203c58a74addc9a2f542a7221191b41724e111af49448b",
+      "sha256": "e55bd43524117c7429203c58a74addc9a2f542a7221191b41724e111af49448b",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "host/device_controller.py",
       "source": "host/device_controller.py",
-      "source_sha256": "34c19d6ed73d9cf12675c3148e0963d71333834eca51a54c58877c475d19b87d",
-      "sha256": "735c2d4a629bc5fafd1fe9e81b5ec587da8d8c9bcf4546919b294bd48de0887b",
-      "transformations": []
+      "source_sha256": "3236d98162a0992eb95cf2f9687e0b74accef126d7881a0e07c824019323e954",
+      "sha256": "809cfc5ad419f634a8d750e922aedbc3c594e8d099f69a5eab3772aad536cd28",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/device_discovery.py",
       "source": "host/device_discovery.py",
       "source_sha256": "43b3122c456116eef4070b44b2f74c4e3203e2b8072e5903e68ebfeabaddb2ba",
-      "sha256": "980da5c135d6d29c947a62fa44bdd90227f072a1b3d98cf5e47c83ab9cd60dc1",
-      "transformations": []
+      "sha256": "cd493ae5c699508ba17bbf1a7959dbb40f6cb3ec19648f9b920120569e85a056",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/device_settings.py",
       "source": "host/device_settings.py",
       "source_sha256": "84db7edc5c58f40e1aca033c3de0d026509a18671b19d86c836322b4a9ef3840",
-      "sha256": "e49552799e51cd6948e9a9785728e7d2705482ddf831c3e4925c3689d6f9c5a6",
-      "transformations": []
+      "sha256": "84db7edc5c58f40e1aca033c3de0d026509a18671b19d86c836322b4a9ef3840",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/device_stdio.py",
-      "source": "host/device_stdio.py",
-      "source_sha256": "dcf1466cc40db02111548475a89f48b1e903ebfa27691f4abafe1f0f2e05f007",
-      "sha256": "40e46b0f02870316aff244378b1d713a348ef3a2df1595e48c14e4e3d13b170b",
-      "transformations": []
+      "source": "installed-owned-source/host/device_stdio.py",
+      "source_sha256": "0c0b653159ac4f943c423c8cac07b1eaef8ff6d3b5bc7040e524b9ac472dfd51",
+      "sha256": "f0e7f6a41451454ec1c78fe171be31ce095a7cbf51f490f187ab3e02ffbeac54",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/effects.py",
       "source": "host/effects.py",
       "source_sha256": "3ad0d0a86f2db57da7affeacf2ffed33d8effba25aa1802c3608963fdcb046fa",
-      "sha256": "67faf6e9c7a7b99abecff4c644e891328778de659d568b7918c6e1b0e8692261",
-      "transformations": []
+      "sha256": "3ad0d0a86f2db57da7affeacf2ffed33d8effba25aa1802c3608963fdcb046fa",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/equalizer.py",
       "source": "host/equalizer.py",
       "source_sha256": "7d55341965a1e27069940251cb561585ec0f3e1830674f773537e406a5a03056",
-      "sha256": "df413b82780b0c9ff9786452ebf209aa0cffe8cd2f5014093fb3ff4296f0f45e",
-      "transformations": []
+      "sha256": "7d55341965a1e27069940251cb561585ec0f3e1830674f773537e406a5a03056",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/profiles.py",
       "source": "host/profiles.py",
       "source_sha256": "4966e7aee6259d62945f5c391a220db197440aec35a48194f5a6e4b0fe5615fc",
-      "sha256": "f472738fc0e9c4fa0691832652f067d0e82a643f52f5fde2d8602fc6950d4778",
-      "transformations": []
+      "sha256": "4966e7aee6259d62945f5c391a220db197440aec35a48194f5a6e4b0fe5615fc",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/protocol.py",
       "source": "host/protocol.py",
       "source_sha256": "87d41c8fea5bcc6e77cb666679237d16c668f9dfd2b5b86959759229e1d0b3f2",
-      "sha256": "52eae4e7eeeb71f1707227626ef870fdea665db9a8bc49b1c444dc651e93e5e3",
-      "transformations": []
+      "sha256": "87d41c8fea5bcc6e77cb666679237d16c668f9dfd2b5b86959759229e1d0b3f2",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/rgb_session.py",
       "source": "host/rgb_session.py",
       "source_sha256": "b1a90394c38926b60688925b3f72a83aab5743353bd9889aa1ef7bc25d7af8bc",
-      "sha256": "3723e669a0e272364da393dffb893d494e9ac738179796099f51e5b59c3d43b9",
-      "transformations": []
+      "sha256": "b1a90394c38926b60688925b3f72a83aab5743353bd9889aa1ef7bc25d7af8bc",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/rgb_worker.py",
       "source": "host/rgb_worker.py",
       "source_sha256": "0d64338b494e2e7289fc346f68f6128d3ca6a524ad1fe28439ebbc63631b37cc",
-      "sha256": "cb90359007a5f1ea51c71203ef28f7b2e52659a68342aff5f7925ce4c411e0c4",
-      "transformations": []
+      "sha256": "0d64338b494e2e7289fc346f68f6128d3ca6a524ad1fe28439ebbc63631b37cc",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/rgb_diagnostics.py",
       "source": "host/rgb_diagnostics.py",
       "source_sha256": "c19e0680b97b3df9b0ff925ef72d4bd9c04f6e8d11e6f4705d931820704a02ce",
-      "sha256": "69151edd5c953a51b15e826bbce4d33186d807280c032362ce9a7dcc54fd1907",
-      "transformations": []
+      "sha256": "c19e0680b97b3df9b0ff925ef72d4bd9c04f6e8d11e6f4705d931820704a02ce",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/windows_hid.py",
       "source": "host/windows_hid.py",
       "source_sha256": "e199d340f9c95d1cfe597000d501b1be66e5443574b423fdc528aabe920296a0",
-      "sha256": "8ca2ec8fda1138f545bb0d5c3920903079c1420b7b799eb6dfb28af09c385587",
-      "transformations": []
+      "sha256": "e199d340f9c95d1cfe597000d501b1be66e5443574b423fdc528aabe920296a0",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "host/panel_server.py",
       "source": "host/panel_server.py",
       "source_sha256": "223593829cd418f14a64b30c45f3db53022bdc717f6dc63c4e42f269488e64f0",
-      "sha256": "4fbcaa4d1078b531dff7f0d6a9c4eb175a5781a20c7e46e77d019b5f1cc9811c",
-      "transformations": []
+      "sha256": "223593829cd418f14a64b30c45f3db53022bdc717f6dc63c4e42f269488e64f0",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "panel/index.html",
       "source": "panel/index.html",
       "source_sha256": "2dbb42ca25e18636422dd1680786a0e355c27b5a084c79574bf235049c08993b",
-      "sha256": "9ce8a2b11dcaa4040b2ec78f15560638e1d8b22a10333f842a27528733130d9e",
-      "transformations": []
+      "sha256": "2dbb42ca25e18636422dd1680786a0e355c27b5a084c79574bf235049c08993b",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "panel/style.css",
       "source": "panel/style.css",
       "source_sha256": "8e4b662115fa96e102613de4f4ad21bc4c3c647b48bc3edcb61bbaa87cf279a1",
-      "sha256": "fcc9431d23e399431aeceb0ced656596e37d96ee3579077d469692b949abd519",
-      "transformations": []
+      "sha256": "3b66d8162590ddecc4f9eb6fb54232e7e0f1dec57c2d6bbae6453315b55fef06",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "panel/app.js",
       "source": "panel/app.js",
       "source_sha256": "5b4f71320a9afb02cbe93af3c89bf3e5c343c6d861dd19ba9458749d2ff44238",
-      "sha256": "4bcc86321b2edb8fc88bb99054b3883a8213017474b4451b62c0ce87eed27de9",
-      "transformations": []
+      "sha256": "5b4f71320a9afb02cbe93af3c89bf3e5c343c6d861dd19ba9458749d2ff44238",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "optional-ai/neural_worker.py",
-      "source": "desktop/optional-ai/neural_worker.py",
-      "source_sha256": "55b4300848b61de237759607ee149901a810c3fb91466ed051f06127ed40dfb7",
-      "sha256": "833cdd86f325505414373966a81155267ccbc8a0444feea05ac9e3681ae82453",
-      "transformations": []
+      "source": "optional-ai/neural_worker.py",
+      "source_sha256": "d7a5f83f24c1eeb29a318d6937ff173d4a42241de7f5a8f44a8e87f5fce8a818",
+      "sha256": "d7a5f83f24c1eeb29a318d6937ff173d4a42241de7f5a8f44a8e87f5fce8a818",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "optional-ai/state_codec.py",
-      "source": "desktop/optional-ai/state_codec.py",
+      "source": "optional-ai/state_codec.py",
       "source_sha256": "5d4a6dace955e57b366ddb8616ad209b6c58253cbe33b885ecec88ee6f92b969",
-      "sha256": "3e3c445243f2c4841792a928d3642a82e34e4046aaee9d3403c00406e0e1c714",
-      "transformations": []
+      "sha256": "5d4a6dace955e57b366ddb8616ad209b6c58253cbe33b885ecec88ee6f92b969",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "desktop/assets/RenderHaloIcon.cs",
       "source": "desktop/assets/RenderHaloIcon.cs",
       "source_sha256": "aa47423a350b5a0e5f47de32344aad6e72b422b6d4a2a9cfe1ea5bbfdbebc7bb",
-      "sha256": "55030379b1d65c86b5dcfabe859767e2e83790c493f749b9c2daca4ffd9fce4b",
+      "sha256": "aa47423a350b5a0e5f47de32344aad6e72b422b6d4a2a9cfe1ea5bbfdbebc7bb",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/app.manifest",
       "source": "desktop/app.manifest",
       "source_sha256": "5f3a8af9711ae446806214aa91fe78b94164c15aadd4912c3fd12176a19e1ece",
-      "sha256": "051a95efe967c6e683c6ece86a9a491fd1df3e8526b5290e23ddbffa2cce4a12",
+      "sha256": "317e5385fd1e4ff541af525e4a9846cb92a4f26d6bd1fffff6690c3c34a7d983",
       "transformations": [
-        "Aligned public manifest with release4.1."
+        "Normalized UTF-8 without BOM and LF line endings for public sources.",
+        "Aligned public application manifest metadata with release5.2.1; asInvoker privilege unchanged."
       ]
     },
     {
       "path": "diagnostics/hid_reject_summary.py",
       "source": "diagnostics/hid_reject_summary.py",
       "source_sha256": "69633935031dd22392f552f1f80622d86277cf1ce90e7a92412d89cd0ca64437",
-      "sha256": "abf01dfa79ff7328b07930571f9b05bca278aafa7efe9c72161ab0abd08ad285",
-      "transformations": []
+      "sha256": "69633935031dd22392f552f1f80622d86277cf1ce90e7a92412d89cd0ca64437",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_device_controller.py",
       "source": "tests/test_device_controller.py",
-      "source_sha256": "ffbf0ba8dd76830c05ae37e381e01df8c3d830e8dde0f6a41dee06daee6471e6",
-      "sha256": "b54837798c4fc98d79863c3acf1bfdefd70516143ecfc12b7d40e4ce873cb5ed",
-      "transformations": []
+      "source_sha256": "c5324fda2105ffc4c1b3e51e2520cdf38a2ccb2a789f83f56d003bc88ac2ea45",
+      "sha256": "c5324fda2105ffc4c1b3e51e2520cdf38a2ccb2a789f83f56d003bc88ac2ea45",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_device_stdio.py",
       "source": "tests/test_device_stdio.py",
       "source_sha256": "baf0e106a21db75fed30d160324bcde15fa41a269b7c929fc4fb946a5650043b",
-      "sha256": "3562e3140f37271d21908dfa2f7f994911b9fd82c766eff0eb92d375e1bfaffc",
-      "transformations": []
+      "sha256": "baf0e106a21db75fed30d160324bcde15fa41a269b7c929fc4fb946a5650043b",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_profiles.py",
       "source": "tests/test_profiles.py",
       "source_sha256": "abf1ffdd1c96a50121a72334b3961e7c624687ec7081abc3d0a1fe56238ad55c",
-      "sha256": "6ddadd6b1cfecd565088f9f24f4714895abe7a721aef7fafea63240f07eac09a",
-      "transformations": []
+      "sha256": "abf1ffdd1c96a50121a72334b3961e7c624687ec7081abc3d0a1fe56238ad55c",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_effects.py",
       "source": "tests/test_effects.py",
       "source_sha256": "f0e24be07e50fd410b450062afae999eb634e901a92a334dfa52fa1dc5645001",
-      "sha256": "9af228cec2ec76e01870502f1872734c710dad180da02c8e110597f7fb82f98e",
-      "transformations": []
+      "sha256": "f0e24be07e50fd410b450062afae999eb634e901a92a334dfa52fa1dc5645001",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_equalizer.py",
       "source": "tests/test_equalizer.py",
       "source_sha256": "912d22088af3c3fe5b3a20ba5e214c7b9e54baa4392add9528bcb80990374262",
-      "sha256": "9c547f339b3d9cc8401ce70b1bc77b6512fd700948628e2b7feb27ae517736da",
-      "transformations": []
+      "sha256": "912d22088af3c3fe5b3a20ba5e214c7b9e54baa4392add9528bcb80990374262",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_rgb_worker.py",
       "source": "tests/test_rgb_worker.py",
       "source_sha256": "de065c2f9ce95cff4cafb7a585c11fb00b913988ffa4de0f0617cebf763fe8be",
-      "sha256": "68013e8c903770831c9abbc466b0a1406b2470ee29d4577f6014650c186118f3",
-      "transformations": []
+      "sha256": "de065c2f9ce95cff4cafb7a585c11fb00b913988ffa4de0f0617cebf763fe8be",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_rgb_session.py",
       "source": "tests/test_rgb_session.py",
       "source_sha256": "d2edd04df121a1320cf14055660de2dd5665cf67aecccca3619c3edc7a01fae3",
-      "sha256": "088156ab0a7fae803a80ce63d256a49a5fa08ba83dbb63ec948b9d834eba585f",
-      "transformations": []
+      "sha256": "d2edd04df121a1320cf14055660de2dd5665cf67aecccca3619c3edc7a01fae3",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_panel_live.py",
       "source": "tests/test_panel_live.py",
       "source_sha256": "c29727b4826279f44b29201a8f54b2301bebf11468d418e12722ed10a6045b0b",
-      "sha256": "1aa44d5ae196133aa0cf5ebf1838ce3e5ffc4bb7a720da2295d8226475fafd85",
-      "transformations": []
+      "sha256": "c29727b4826279f44b29201a8f54b2301bebf11468d418e12722ed10a6045b0b",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_handshake_notifications.py",
       "source": "tests/test_handshake_notifications.py",
       "source_sha256": "c9b8583a476493abd69969c49fb86d25802c23f5ca0ba5720e6c7ef2f48a6fa2",
-      "sha256": "ae5617ca2872b89f2c288d1dfa8a8f3c27c7274e084b09e72ac82b31c73379ad",
-      "transformations": []
+      "sha256": "c9b8583a476493abd69969c49fb86d25802c23f5ca0ba5720e6c7ef2f48a6fa2",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "tests/test_hid_reject_summary.py",
       "source": "tests/test_hid_reject_summary.py",
       "source_sha256": "6d389590d0f03359bc22bb3cfffefbe720a1018953ac491b770bd9f94e978e77",
-      "sha256": "a4a702ec89fb34a0978854cfc8b646d88c0c5c49edc3c400c18cba006d109631",
-      "transformations": []
+      "sha256": "6d389590d0f03359bc22bb3cfffefbe720a1018953ac491b770bd9f94e978e77",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
+      ]
     },
     {
       "path": "desktop/tests/VoiceEffectsChecks.cs",
       "source": "desktop/tests/VoiceEffectsChecks.cs",
-      "source_sha256": "509ee5cce6ea1263fe8d9762ece6f4d7b8c3bf6e57a40c46015e011352ba5125",
-      "sha256": "0fce7d856295f4f126b471a6879a69f1e29ee0a877af37b832ec5f414639e19b",
+      "source_sha256": "b2392fb89ad2a1beafaef0d1a5a0298d061a4d7f513139e2f8b2814caf1ca007",
+      "sha256": "43d8468ee8e28974c16c725ce752f94d94d8f754fd608da1e8d639b960d70853",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/VoiceAudioTests.cs",
       "source": "desktop/tests/VoiceAudioTests.cs",
       "source_sha256": "fa55aeb079094bac93a13684609d5db3bc8de835c2db0f3cbe2b357f3c357e39",
-      "sha256": "ab4c70a4ea1ee8b69b74e8f330899bdc5be24e9051443d9122c260d57ca29657",
+      "sha256": "fa55aeb079094bac93a13684609d5db3bc8de835c2db0f3cbe2b357f3c357e39",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/VoiceSystemMicrophoneTests.cs",
       "source": "desktop/tests/VoiceSystemMicrophoneTests.cs",
       "source_sha256": "60bf40661d32b8771f6b0e0b9e780b2679f6e9bac4c32bc17b5b08fa4a5cdfeb",
-      "sha256": "d05b2feb743662d1506b17225e4eaf9c7f0a33081c3d974c30b17b672d2f9d3c",
+      "sha256": "60bf40661d32b8771f6b0e0b9e780b2679f6e9bac4c32bc17b5b08fa4a5cdfeb",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/VoiceGlobalModeChecks.cs",
       "source": "desktop/tests/VoiceGlobalModeChecks.cs",
       "source_sha256": "63bf0fb1ba4f937f8aa0278b74cfa55d7f8ffda1d68c37193bf1751c5c01202d",
-      "sha256": "9d71cd917f67bc58cccbdb2194f70bb21aaae8a55d72ac774dcdd1579c968524",
+      "sha256": "63bf0fb1ba4f937f8aa0278b74cfa55d7f8ffda1d68c37193bf1751c5c01202d",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/VoiceDeviceSelectionChecks.cs",
       "source": "desktop/tests/VoiceDeviceSelectionChecks.cs",
       "source_sha256": "a0409c831e27fad431690db2b57986269a50bf729b815415b99f32932a541a2c",
-      "sha256": "3907824eb4fcb06d7bb517910ddd4fe37dfcc42aaf42bf794bdc5ccccb5afa83",
+      "sha256": "a0409c831e27fad431690db2b57986269a50bf729b815415b99f32932a541a2c",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/AudioInputPresentationChecks.cs",
       "source": "desktop/tests/AudioInputPresentationChecks.cs",
       "source_sha256": "9b206069e4f6e764666be9ff0996d07fb5cad3e8ad2d464d1c5cab316b10a35c",
-      "sha256": "1476013ff460f677ab21dc37081aa4dbbe6fe76f10a731527df0c8229823f909",
+      "sha256": "9b206069e4f6e764666be9ff0996d07fb5cad3e8ad2d464d1c5cab316b10a35c",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/HidRecoveryChecks.cs",
       "source": "desktop/tests/HidRecoveryChecks.cs",
-      "source_sha256": "069799ccf42f2f9b2e74a7b1d41b67db0f7fa13cdf6196b857c8f68be2f2eeb4",
-      "sha256": "c3b0e4056a586739ae170d96d2e651a00acb7d5db6edb1f28c07898366c1dcaf",
+      "source_sha256": "80acb0ddffc0ee081794cdac4064a17b4ea2fc7d0a4543dd8a9909253376c841",
+      "sha256": "80acb0ddffc0ee081794cdac4064a17b4ea2fc7d0a4543dd8a9909253376c841",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
       "path": "desktop/tests/VoiceRadioSquelchChecks.cs",
       "source": "desktop/tests/VoiceRadioSquelchChecks.cs",
       "source_sha256": "5a0b3eb26ff65b56042767118701737073380d0d0b49464e6ad1864bcdc5dc27",
-      "sha256": "1afda5ee6850c70d90b555c18d68e31697287881f421f905013e3dc4559dfaeb",
+      "sha256": "0828af1b32c509db6f743fb22f76d4ff0f9e560c69e4cb3c1449cf1fc338c5bd",
       "transformations": [
-        "Normalized UTF-8 without BOM for the public repository."
+        "Normalized UTF-8 without BOM and LF line endings for public sources."
       ]
     },
     {
-      "path": "experimental/firmware/led_patch.s",
+      "path": "experimental/firmware/legacy-v1/led_patch.s",
       "source": "firmware/led_patch.s",
       "source_sha256": "07a62e1ff7e9b223a92019d5aa6d9bcf483ca7a001f8b63a422a2bf9117b5691",
       "sha256": "4b32d788d2e292364e355f042c9344f27691f9a98f5051508e6a240294612ed9",
-      "transformations": []
+      "transformations": [
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
+      ]
     },
     {
-      "path": "experimental/firmware/protocol_patch.s",
+      "path": "experimental/firmware/legacy-v1/protocol_patch.s",
       "source": "firmware/protocol_patch.s",
       "source_sha256": "7311bfb68b8a81a97fc955161fd82735a957a43773d1e7cb7c5395d5aaaec589",
       "sha256": "43e5cdbe3ec8b366b96cff0aea49b10a113a23a0bc2ff111e01feb4bcff48f75",
-      "transformations": []
+      "transformations": [
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
+      ]
     },
     {
-      "path": "experimental/firmware/build_patch.py",
+      "path": "experimental/firmware/legacy-v1/build_patch.py",
       "source": "firmware/build_patch.py",
       "source_sha256": "82c30f5b4ba7e89b2388066e1f75b891a05d9a54a6034bdccebb1a4130b0989f",
       "sha256": "99fe5c57ab4dd186e0481061a79990375614d521a093b24ece947eb374570e8e",
       "transformations": [
-        "Removed private analysis/dependency paths and implicit stock fixture. Explicit original input required; no flasher/vendor image."
+        "Removed private analysis/dependency paths and implicit stock fixture. Explicit original input required; no flasher/vendor image.",
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
       ]
     },
     {
-      "path": "experimental/firmware/memory-map.json",
+      "path": "experimental/firmware/legacy-v1/memory-map.json",
       "source": "firmware/memory-map.json",
       "source_sha256": "7f0dc2c49694ab67ddc6a365a9b55178962682997e4ccbad65ec91303460404e",
       "sha256": "bbe701c32e785f509a5ea52fc59f338fc919942950528c65c680cdb0c591ba76",
-      "transformations": []
+      "transformations": [
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
+      ]
     },
     {
-      "path": "experimental/firmware/protocol-spec.json",
+      "path": "experimental/firmware/legacy-v1/protocol-spec.json",
       "source": "firmware/protocol-spec.json",
       "source_sha256": "8be5d9a457fd4fc911065184ff109c7fcb202e190b86829f6b12d8dcaf86090b",
       "sha256": "a8d5437befbf83bfcf59103548c7aa70a7a3a98189eb9e167576e272ec6d6b69",
-      "transformations": []
+      "transformations": [
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
+      ]
     },
     {
       "path": "host/__init__.py",
       "source": "authored-public-packaging",
       "sha256": "7ec2ac670fde0acde03ffac9e2365e00030970e595555fe2205288207cd229fc",
-      "transformations": []
+      "transformations": [],
+      "source_sha256": "7ec2ac670fde0acde03ffac9e2365e00030970e595555fe2205288207cd229fc"
     },
     {
       "path": "diagnostics/__init__.py",
       "source": "authored-public-packaging",
       "sha256": "628e00af339c4950ba60c1e668b10352cfcac4976170302b8bcdb8132417ed5a",
-      "transformations": []
+      "transformations": [],
+      "source_sha256": "628e00af339c4950ba60c1e668b10352cfcac4976170302b8bcdb8132417ed5a"
     },
     {
       "path": "scripts/build.ps1",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "c24c346b8897a1fb147544279087e7d3ac28e8913b5abcf45b0093f88201b3b1"
+      "sha256": "86587eb0f684c5751e5c00a8885a3f9092a8526f3bf7efe78caf2312cffd7f78",
+      "source_sha256": "86587eb0f684c5751e5c00a8885a3f9092a8526f3bf7efe78caf2312cffd7f78"
     },
     {
       "path": "scripts/run_python_tests.py",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "cb8fb561ba8091b340e5c86a74587e1eed50d98c7024eedf61fe4538193eac71"
+      "sha256": "cb8fb561ba8091b340e5c86a74587e1eed50d98c7024eedf61fe4538193eac71",
+      "source_sha256": "cb8fb561ba8091b340e5c86a74587e1eed50d98c7024eedf61fe4538193eac71"
     },
     {
       "path": "scripts/test-python.ps1",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "29ff2fbbdae9dde1f3e3010d60621c06c01240391c423dd170a2ddcc4f34cead"
+      "sha256": "29ff2fbbdae9dde1f3e3010d60621c06c01240391c423dd170a2ddcc4f34cead",
+      "source_sha256": "29ff2fbbdae9dde1f3e3010d60621c06c01240391c423dd170a2ddcc4f34cead"
     },
     {
       "path": "scripts/test-desktop.ps1",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "93a0979fa4af20c890a7e7fd1c557f1b38315388d6507e9e1b02ed6a45e47572"
+      "sha256": "3d564a52d35c78d34296f54355698c09d07cb3d2a785e5415280a261bff8de01",
+      "source_sha256": "3d564a52d35c78d34296f54355698c09d07cb3d2a785e5415280a261bff8de01"
     },
     {
       "path": ".gitignore",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "cbe0d4e01f378459f91eb939297c261bd38b0a0ef9c295dcad9087b7edf1842a"
+      "sha256": "cbe0d4e01f378459f91eb939297c261bd38b0a0ef9c295dcad9087b7edf1842a",
+      "source_sha256": "cbe0d4e01f378459f91eb939297c261bd38b0a0ef9c295dcad9087b7edf1842a"
     },
     {
       "path": ".gitattributes",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "894d69caa08a22ff886647033d81a4679a72741d545f0beca6edf34d8fd76986"
+      "sha256": "894d69caa08a22ff886647033d81a4679a72741d545f0beca6edf34d8fd76986",
+      "source_sha256": "894d69caa08a22ff886647033d81a4679a72741d545f0beca6edf34d8fd76986"
     },
     {
       "path": "optional-ai/requirements.txt",
       "source": "authored-public-packaging",
       "transformations": [],
-      "sha256": "8af23c92b58e09b970a27cb9358f64239b07ce011cd965243b081bc0f18e53da"
+      "sha256": "8af23c92b58e09b970a27cb9358f64239b07ce011cd965243b081bc0f18e53da",
+      "source_sha256": "8af23c92b58e09b970a27cb9358f64239b07ce011cd965243b081bc0f18e53da"
     },
     {
-      "path": "experimental/firmware/requirements.txt",
+      "path": "experimental/firmware/legacy-v1/requirements.txt",
       "source": "authored-public-packaging",
-      "transformations": [],
-      "sha256": "4518001b9983056605059254f6b5a619f5ad37555adb5c7bf455fd8dd1ea954a"
+      "transformations": [
+        "Retained under legacy-v1 as historical code; not the current C7 installation path."
+      ],
+      "sha256": "4518001b9983056605059254f6b5a619f5ad37555adb5c7bf455fd8dd1ea954a",
+      "source_sha256": "4518001b9983056605059254f6b5a619f5ad37555adb5c7bf455fd8dd1ea954a"
+    },
+    {
+      "path": "host/frame_v2_adapter.py",
+      "source": "installed-owned-source/host/frame_v2_adapter.py",
+      "source_sha256": "0d73cbf8d0a1afb017894341f54a09ae999abc3fe97f7366e8bc0f280ebb822d",
+      "sha256": "0d73cbf8d0a1afb017894341f54a09ae999abc3fe97f7366e8bc0f280ebb822d",
+      "transformations": [
+        "Copied project-owned protocol code only; no installed-firmware descriptor, trace, log or device data included.",
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "host/dm30_diag_v2.py",
+      "source": "installed-owned-source/host/dm30_diag_v2.py",
+      "source_sha256": "16e245aa5b14328d4d98cabffb6a10e85448a3aa68af51b9d32ad1c45c4a3189",
+      "sha256": "16e245aa5b14328d4d98cabffb6a10e85448a3aa68af51b9d32ad1c45c4a3189",
+      "transformations": [
+        "Copied project-owned protocol code only; no installed-firmware descriptor, trace, log or device data included.",
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "host/rgb_transport_trace.py",
+      "source": "installed-owned-source/host/rgb_transport_trace.py",
+      "source_sha256": "8a2037876d93898ba97c3a29f474f35981a18a363a914cd486345de2898c2f72",
+      "sha256": "46744506e9d738029d7fe5a5abf713698cb54a74e2bf57e39ce227d7194f0c21",
+      "transformations": [
+        "Copied project-owned protocol code only; no installed-firmware descriptor, trace, log or device data included.",
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "optional-ai/effect_processors.py",
+      "source": "optional-ai/effect_processors.py",
+      "source_sha256": "b9dd69df307edabbda344635e509b2d47b2db7f6985f65d4793ed23985844d7d",
+      "sha256": "b9dd69df307edabbda344635e509b2d47b2db7f6985f65d4793ed23985844d7d",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "optional-ai/radio_squelch.py",
+      "source": "optional-ai/radio_squelch.py",
+      "source_sha256": "42e28f3e20e3562c080d48f323c8caf48c2be668857d271ab9eeaf05f615c493",
+      "sha256": "42e28f3e20e3562c080d48f323c8caf48c2be668857d271ab9eeaf05f615c493",
+      "transformations": [
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "desktop/assets/RenderAiIcon.cs",
+      "source": "desktop/assets/RenderAiIcon.cs",
+      "source_sha256": "8a2c4dfcc3f99a0698fa027b131fcacb884b28040d3790491b9aaefbc6b204bb",
+      "sha256": "8a2c4dfcc3f99a0698fa027b131fcacb884b28040d3790491b9aaefbc6b204bb",
+      "transformations": [
+        "Project-owned overlay generator; original base icon is generated by RenderHaloIcon.cs.",
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "desktop/tests/VoicePanel5Checks.cs",
+      "source": "desktop/tests/VoicePanel5Checks.cs",
+      "source_sha256": "f9f2ba5b8204c276d43e4229396d24fa2a2dbba5f7396aee0271666a812c86da",
+      "sha256": "b8eb7b23c47ad852d7d56f0b41cc4bb992215b87dcac26511625dc2745ed1ef9",
+      "transformations": [
+        "Hidden inert WinForms preview tests; no hardware, audio endpoints or registry.",
+        "Normalized UTF-8 without BOM and LF line endings."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/prepare_firmware.py",
+      "source": "experimental-kit/setup/prepare_firmware.py",
+      "source_sha256": "661ae614ebdbb07aa9af6d98b23f3c9be170d7260d171ef4363ff7e87d997e77",
+      "sha256": "661ae614ebdbb07aa9af6d98b23f3c9be170d7260d171ef4363ff7e87d997e77",
+      "transformations": [
+        "Project-owned exact-file helper only. No vendor binary or device data. Explicit own-folder import setup supports isolated CPython."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/c7-patch.json",
+      "source": "experimental-kit/setup/c7-patch.json",
+      "source_sha256": "6f813376b893e08554d423a864b4f9072e5da978e8afc8ea9e88266675ab58b3",
+      "sha256": "6f813376b893e08554d423a864b4f9072e5da978e8afc8ea9e88266675ab58b3",
+      "transformations": [
+        "Project-owned exact-file helper, signatures or patch recipe only. No vendor image, binary updater or actual device data."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/container_format.py",
+      "source": "experimental-kit/setup/container_format.py",
+      "source_sha256": "dc5c5b7a748ccf307d7bbd96fa5db2fabc7342d7856991fa59d7576c5efaeb1b",
+      "sha256": "dc5c5b7a748ccf307d7bbd96fa5db2fabc7342d7856991fa59d7576c5efaeb1b",
+      "transformations": [
+        "Project-owned exact-file helper, signatures or patch recipe only. No vendor image, binary updater or actual device data."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/prepare_updater.py",
+      "source": "experimental-kit/setup/prepare_updater.py",
+      "source_sha256": "bc4fe520e1638e21997178cc0633a11bfa813a5745e9d276c264b57137a4a727",
+      "sha256": "bc4fe520e1638e21997178cc0633a11bfa813a5745e9d276c264b57137a4a727",
+      "transformations": [
+        "Project-owned exact-file helper, signatures or patch recipe only. No vendor image, binary updater or actual device data."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/updater-files.json",
+      "source": "experimental-kit/setup/updater-files.json",
+      "source_sha256": "c9e6a6ccbd219ea3f71edd0ec4f64bf44d9e6d24772646a70456159bc1f022e4",
+      "sha256": "c9e6a6ccbd219ea3f71edd0ec4f64bf44d9e6d24772646a70456159bc1f022e4",
+      "transformations": [
+        "Project-owned exact-file helper, signatures or patch recipe only. No vendor image, binary updater or actual device data."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/serve_firmware.py",
+      "source": "experimental-kit/setup/serve_firmware.py",
+      "source_sha256": "c9fb7df42637b6be45ce0945e63caa5f9bc34fc7c9dcdd9aac6bff7d4bf0eefb",
+      "sha256": "c9fb7df42637b6be45ce0945e63caa5f9bc34fc7c9dcdd9aac6bff7d4bf0eefb",
+      "transformations": [
+        "Project-owned exact-file helper only. No vendor binary or device data. Explicit own-folder import setup supports isolated CPython."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/test_kit.py",
+      "source": "experimental-kit/setup/test_kit.py",
+      "source_sha256": "df0db1b3c57a44c918988b9ff85c319c3546e3a315c462a25ae2907def531541",
+      "sha256": "df0db1b3c57a44c918988b9ff85c319c3546e3a315c462a25ae2907def531541",
+      "transformations": [
+        "Project-owned exact-file helper, signatures or patch recipe only. No vendor image, binary updater or actual device data."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/firmware-source/led_patch.s",
+      "source": "experimental-kit/setup/firmware-source/led_patch.s",
+      "source_sha256": "3e3808f8082bb6d4b552a4cd5ff9a2c414b1f6db04a79b3e5231e6c3c5cc5eaf",
+      "sha256": "3e3808f8082bb6d4b552a4cd5ff9a2c414b1f6db04a79b3e5231e6c3c5cc5eaf",
+      "transformations": [
+        "Project-authored C7 ARM assembly only; no original firmware image."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/firmware-source/protocol_patch.s",
+      "source": "experimental-kit/setup/firmware-source/protocol_patch.s",
+      "source_sha256": "aad8237b548edc74e413d4463c9cfb53e6a7e2124b8cc1337b537c274c32bc63",
+      "sha256": "aad8237b548edc74e413d4463c9cfb53e6a7e2124b8cc1337b537c274c32bc63",
+      "transformations": [
+        "Project-authored C7 ARM assembly only; no original firmware image."
+      ]
+    },
+    {
+      "path": "experimental/firmware/c7/firmware-source/tx_driver.s",
+      "source": "experimental-kit/setup/firmware-source/tx_driver.s",
+      "source_sha256": "3470705b7cbb0d57e1b28209bb086d9241bcbcb0159a701fe40953d74437d5e1",
+      "sha256": "3470705b7cbb0d57e1b28209bb086d9241bcbcb0159a701fe40953d74437d5e1",
+      "transformations": [
+        "Project-authored C7 ARM assembly only; no original firmware image."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/c7-patch.json",
+      "source": "experimental-kit/setup/c7-patch.json",
+      "source_sha256": "6f813376b893e08554d423a864b4f9072e5da978e8afc8ea9e88266675ab58b3",
+      "sha256": "6f813376b893e08554d423a864b4f9072e5da978e8afc8ea9e88266675ab58b3",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/configure_ai.py",
+      "source": "experimental-kit/setup/configure_ai.py",
+      "source_sha256": "317e66cb83a3277ef64ca397b7544c6d9305f1fd61433b0f51d74e3027cdbe07",
+      "sha256": "317e66cb83a3277ef64ca397b7544c6d9305f1fd61433b0f51d74e3027cdbe07",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/confirm_c7.py",
+      "source": "experimental-kit/setup/confirm_c7.py",
+      "source_sha256": "7f81c603417bd07fb19a3bf2d1984392ba3158cc077f5527f92bb20c9022c8f3",
+      "sha256": "7f81c603417bd07fb19a3bf2d1984392ba3158cc077f5527f92bb20c9022c8f3",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/container_format.py",
+      "source": "experimental-kit/setup/container_format.py",
+      "source_sha256": "dc5c5b7a748ccf307d7bbd96fa5db2fabc7342d7856991fa59d7576c5efaeb1b",
+      "sha256": "dc5c5b7a748ccf307d7bbd96fa5db2fabc7342d7856991fa59d7576c5efaeb1b",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/prepare_firmware.py",
+      "source": "experimental-kit/setup/prepare_firmware.py",
+      "source_sha256": "661ae614ebdbb07aa9af6d98b23f3c9be170d7260d171ef4363ff7e87d997e77",
+      "sha256": "661ae614ebdbb07aa9af6d98b23f3c9be170d7260d171ef4363ff7e87d997e77",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/prepare_updater.py",
+      "source": "experimental-kit/setup/prepare_updater.py",
+      "source_sha256": "bc4fe520e1638e21997178cc0633a11bfa813a5745e9d276c264b57137a4a727",
+      "sha256": "bc4fe520e1638e21997178cc0633a11bfa813a5745e9d276c264b57137a4a727",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/serve_firmware.py",
+      "source": "experimental-kit/setup/serve_firmware.py",
+      "source_sha256": "c9fb7df42637b6be45ce0945e63caa5f9bc34fc7c9dcdd9aac6bff7d4bf0eefb",
+      "sha256": "c9fb7df42637b6be45ce0945e63caa5f9bc34fc7c9dcdd9aac6bff7d4bf0eefb",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/test_kit.py",
+      "source": "experimental-kit/setup/test_kit.py",
+      "source_sha256": "df0db1b3c57a44c918988b9ff85c319c3546e3a315c462a25ae2907def531541",
+      "sha256": "df0db1b3c57a44c918988b9ff85c319c3546e3a315c462a25ae2907def531541",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/updater-files.json",
+      "source": "experimental-kit/setup/updater-files.json",
+      "source_sha256": "c9e6a6ccbd219ea3f71edd0ec4f64bf44d9e6d24772646a70456159bc1f022e4",
+      "sha256": "c9e6a6ccbd219ea3f71edd0ec4f64bf44d9e6d24772646a70456159bc1f022e4",
+      "transformations": [
+        "Exact project-owned ZIP setup source. Adjacent Maono Pro folder is expected when used in extracted kit layout. No vendor or runtime binaries included."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/firmware-source/led_patch.s",
+      "source": "experimental-kit/setup/firmware-source/led_patch.s",
+      "source_sha256": "3e3808f8082bb6d4b552a4cd5ff9a2c414b1f6db04a79b3e5231e6c3c5cc5eaf",
+      "sha256": "3e3808f8082bb6d4b552a4cd5ff9a2c414b1f6db04a79b3e5231e6c3c5cc5eaf",
+      "transformations": [
+        "Project-authored ARM assembly only; same source as current C7 folder."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/firmware-source/protocol_patch.s",
+      "source": "experimental-kit/setup/firmware-source/protocol_patch.s",
+      "source_sha256": "aad8237b548edc74e413d4463c9cfb53e6a7e2124b8cc1337b537c274c32bc63",
+      "sha256": "aad8237b548edc74e413d4463c9cfb53e6a7e2124b8cc1337b537c274c32bc63",
+      "transformations": [
+        "Project-authored ARM assembly only; same source as current C7 folder."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/setup/firmware-source/tx_driver.s",
+      "source": "experimental-kit/setup/firmware-source/tx_driver.s",
+      "source_sha256": "3470705b7cbb0d57e1b28209bb086d9241bcbcb0159a701fe40953d74437d5e1",
+      "sha256": "3470705b7cbb0d57e1b28209bb086d9241bcbcb0159a701fe40953d74437d5e1",
+      "transformations": [
+        "Project-authored ARM assembly only; same source as current C7 folder."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/Launch Maono Pro.cmd",
+      "source": "experimental-kit/Launch Maono Pro.cmd",
+      "source_sha256": "3ffe087a5bed6a6b8ab6eef04b73b44694cf2e1c17fbb7403898ffe86095c250",
+      "sha256": "3ffe087a5bed6a6b8ab6eef04b73b44694cf2e1c17fbb7403898ffe86095c250",
+      "transformations": [
+        "Exact source of optional Windows launcher; only starts adjacent application when explicitly run."
+      ]
+    },
+    {
+      "path": "packaging/installation-kit/seal_kit.py",
+      "source": "experimental-kit/seal_kit.py",
+      "source_sha256": "3d230aa09b0a632bc3617ccac271960fcf30a7e2acb3be3d4e24d72131e8841a",
+      "sha256": "e4d00e4140f259b9ed7ece7867e23908d57d4bd8e04a9f452360ca14197d7694",
+      "transformations": [
+        "Made kit-root, public-root and output explicit CLI paths; reject existing/output-inside-input archive; no application execution or downloads.",
+        "Replaced developer-specific privacy patterns with generic account-path/credential patterns; report states only sealer checks actually performed, without inheriting private audit claims."
+      ]
     }
   ],
   "excluded": [
@@ -582,14 +947,19 @@
   "privacy_note": "Generic protocol/register constants and clearly synthetic test endpoints/serials are code, not captured device identifiers. No actual device instance path or serial is included.",
   "firmware_note": "Experimental ASM is project-authored; builder contains short expected instruction signatures and offsets to reject a wrong user-supplied base. No stock image or flashing utility. Rights review is separate from technical audit.",
   "validation": {
-    "public_source_compile": "passed; scripts/build.ps1, output outside public tree; application not started",
-    "desktop_mock_suites": 8,
-    "desktop_mock_assertions": 326,
+    "public_source_compile": "passed; application not started",
+    "desktop_mock_suites": 9,
+    "desktop_mock_assertions": 1763,
     "python_tests": 116,
-    "python_tests_result": "passed; ephemeral 127.0.0.1 test server allowed; no external network",
+    "python_tests_result": "passed; local127.0.0.1 fake HTTP allowed outside socket-restricted sandbox; no external network",
+    "ui_assertions": 1396,
     "device_audio_registry_access_during_checks": false,
     "third_party_binaries_firmware_models_profiles_included": false,
     "known_private_identifier_and_credential_pattern_scan": "passed",
-    "limits": "Technical curation and build checks are not a legal rights clearance or hardware compatibility guarantee."
+    "kit_file_helper_checks": "4 passed independently on exact local reference inputs; source hardware flasher not run",
+    "limits": "Technical tests are not a legal rights clearance or a compatibility/recovery guarantee for other devices.",
+    "kit_isolated_cpython_helpers": "Explicit own-folder import path added for isolated controller runtime; exact C7 build/provider validation passed in separately assembled kit.",
+    "packaging_source": "Project-owned setup and explicit-path sealing source only; no compiled runtime in source tree.",
+    "final_c7_helper_checks": "4 passed on current public-source/experimental/firmware/c7/test_kit.py with exact local official inputs. No USB, listener or updater execution. Restricted sandbox strict-path resolution required file-only elevated run."
   }
 }

@@ -360,7 +360,8 @@ class DeviceControllerTests(unittest.TestCase):
         controller, transport = self.make(notification_burst=40, read_delay=0.002)
         self.ready(controller)
         wait_for(lambda: bool(controller.settings_snapshot()["identity"]))
-        expected_queries = (len(set([spec.register for spec in SETTINGS.values()]) | set(EQ_REGISTERS)) + 11) // 12 + 2
+        expected_queries = ((len(set([spec.register for spec in SETTINGS.values()]) | set(EQ_REGISTERS)) + 5) // 6
+                            + (len(IDENTITY_REGISTERS) + 5) // 6)
         self.assertGreaterEqual(controller.snapshot()["ignored_status_reports"], 40 * expected_queries)
         self.assertEqual(transport.query_count, expected_queries)
         self.assertGreater(len(transport.frame_times), 3)

@@ -11,9 +11,11 @@ import struct
 import argparse
 from pathlib import Path
 import time
+import tomllib
 
 SAMPLE_RATE=48000
 BLOCK=960
+PRESETS=('Anime','Ghost','Telephone','Tokina','Sensei','Female')
 
 def exact_read(stream,size,allow_eof=False):
     chunks=[]
@@ -49,8 +51,33 @@ def load_config(path):
     config['voice_id']=voice
     return config
 
-def run(config_path):
+def preset_config(config,config_path,preset):
+    if preset not in PRESETS:
+        raise ValueError('Unknown preset')
+    # The default path intentionally retains the original Tsukuyomi profile,
+    # parameters and warm-up; no generated profile replaces the user's file.
+    if preset not in ('Tokina','Sensei','Female'):
+        return config
+    config=dict(config)
+    if preset=='Tokina':
+        config.update(voice_id=2,pitch_shift=18.,formant_shift=1.5,input_gain_db=11.28)
+    else:
+        model=(config_path.parent.parent/'Neural/plugin/beatrice_paraphernalia_jvs/beatrice_paraphernalia_jvs.toml').resolve()
+        if not model.is_file():
+            raise ValueError('Missing '+('Female' if preset=='Female' else 'Sensei')+' model')
+        # Female is the user's selected audition08 / JVS060, kept separate
+        # from the existing Sensei and Tsukuyomi settings.
+        config.update(model_path=str(model),voice_id=59 if preset=='Female' else 5,
+                      pitch_shift=17. if preset=='Female' else 0.,
+                      formant_shift=0.,input_gain_db=11.28)
+    model=tomllib.loads(Path(config['model_path']).read_text(encoding='utf-8-sig'))
+    if str(config['voice_id']) not in model.get('voice',{}):
+        raise ValueError('Requested voice is absent from the selected model')
+    return config
+
+def run(config_path,preset='Anime'):
     config=load_config(config_path)
+    config=preset_config(config,config_path,preset)
     # Only this child process receives this setting and package search path.
     os.environ.setdefault('OPENBLAS_NUM_THREADS','1')
     sys.path.insert(0,str(Path(__file__).resolve().parent))
@@ -58,29 +85,41 @@ def run(config_path):
     import numpy as np
     import pedalboard
     from state_codec import patch_state
-    plugin=pedalboard.load_plugin(config['plugin_path'])
-    plugin.raw_state=patch_state(plugin.raw_state,model_path=config['model_path'],voice_id=config['voice_id'])
-    plugin.voice='ID '+str(config['voice_id'])
-    plugin.formant_shift_st=config['formant_shift']
-    plugin.pitch_shift_st=config['pitch_shift']
-    plugin.input_gain_db=config['input_gain_db']
-    plugin.output_gain_db=0.0
-    plugin.intonation_intensity=1.0
-    plugin.pitch_correction=0.0
-    plugin.latency_reporting='Off — Responsive'
+    neural=preset not in ('Ghost','Telephone')
+    if neural:
+        plugin=pedalboard.load_plugin(config['plugin_path'])
+        plugin.raw_state=patch_state(plugin.raw_state,model_path=config['model_path'],voice_id=config['voice_id'])
+        plugin.voice='ID '+str(config['voice_id'])
+        plugin.formant_shift_st=config['formant_shift']
+        plugin.pitch_shift_st=config['pitch_shift']
+        plugin.input_gain_db=config['input_gain_db']
+        plugin.output_gain_db=0.0
+        plugin.intonation_intensity=1.1 if preset=='Tokina' else 1.0
+        plugin.pitch_correction=0.0
+        plugin.latency_reporting='Off — Responsive'
+    else:
+        from effect_processors import EffectProcessor
+        plugin=EffectProcessor(preset,config['input_gain_db'])
     # Advance inference before READY. This is synthetic, not a recording.
     warm=np.random.default_rng(123).normal(0,1e-7,SAMPLE_RATE*3//10).astype(np.float32)
-    warm_result=np.asarray(plugin.process(warm,SAMPLE_RATE,buffer_size=BLOCK,reset=True),dtype=np.float32)
-    if not np.all(np.isfinite(warm_result)) or float(np.max(np.abs(warm_result)))<1e-8:
+    if neural:
+        warm_result=np.asarray(plugin.process(warm,SAMPLE_RATE,buffer_size=BLOCK,reset=True),dtype=np.float32)
+    else:
+        warm_result=np.concatenate([plugin.process(warm[at:at+BLOCK],SAMPLE_RATE,buffer_size=BLOCK,reset=at==0)
+                                    for at in range(0,len(warm),BLOCK)])
+    if not np.all(np.isfinite(warm_result)) or (neural and float(np.max(np.abs(warm_result)))<1e-8):
         # This exact official model has a repeatable non-zero warm-up response.
         # setState itself masks model-loading errors, so don't signal READY
         # merely because assigning the preset succeeded.
         raise RuntimeError('Model produced no valid warm-up response')
-    from state_codec import summary
-    actual=summary(plugin.raw_state)['parameters']
-    for key,wanted in (('2',config['voice_id']),('3',config['formant_shift']),('4',config['pitch_shift'])):
-        if abs(actual[key]-wanted)>1e-3:
-            raise RuntimeError('Plugin parameter mismatch')
+    if neural:
+        from state_codec import summary
+        actual=summary(plugin.raw_state)['parameters']
+        for key,wanted in (('2',config['voice_id']),('3',config['formant_shift']),('4',config['pitch_shift'])):
+            if abs(actual[key]-wanted)>1e-3:
+                raise RuntimeError('Plugin parameter mismatch')
+        if preset!='Anime' and actual['1']!=config['model_path']:
+            raise RuntimeError('Plugin model mismatch')
     inp=sys.stdin.buffer
     out=sys.stdout.buffer
     out.write(b'MPTN'+struct.pack('<III',1,SAMPLE_RATE,BLOCK))
@@ -114,9 +153,10 @@ def run(config_path):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--config',required=True,type=Path)
+    parser.add_argument('--preset',choices=PRESETS,default='Anime')
     args=parser.parse_args()
     try:
-        run(args.config.resolve())
+        run(args.config.resolve(),args.preset)
     except Exception as exc:
         # Never write logs to the binary protocol or include microphone PCM.
         print('WORKER_ERROR '+type(exc).__name__+': '+str(exc)[:300],file=sys.stderr,flush=True)
